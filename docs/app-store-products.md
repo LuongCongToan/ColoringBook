@@ -169,7 +169,7 @@ App #1 (TinnitusRelief) của nhóm bị từ chối hai lần vì Guideline 3.1
 - Nút Restore Purchases.
 - Thêm màn bán hàng mới thì tìm lại mọi chỗ gọi hàm mua và kiểm từng màn.
 
-**Trang sản phẩm trên App Store:** dán đoạn sau vào cuối Description, ở **mọi** localization:
+**Trang sản phẩm trên App Store:** Apple chỉ bắt link Terms of Use (EULA, trong Description hoặc ô EULA) và link Privacy Policy (ô Privacy Policy URL); tên gói, thời hạn, giá phải có **trong app** trước nút mua (paywall đã có). Chốt 2026-11-28: Description chỉ kết thúc bằng hai link, không dán đoạn điều khoản. Đoạn điều khoản bên dưới giữ làm **dự phòng**: nếu App Review từ chối vì 3.1.2 thì dán vào cuối Description mọi ngôn ngữ rồi nộp lại. Bản dự phòng tiếng Anh:
 
 ```
 SUBSCRIPTION TERMS

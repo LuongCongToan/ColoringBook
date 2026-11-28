@@ -11,7 +11,7 @@ Tiếng Tây Ban Nha và Pháp có hai bản trên App Store (Mexico/Spain, Fran
 
 **Keywords** chỉ đổi được khi gửi phiên bản mới. Đây là bản đầu, chưa kiểm bằng search hints của từng nước. Apple ghép chữ từ Name, Subtitle và Keywords, nên Keywords không lặp chữ đã có ở hai ô kia. Viết liền, cách nhau bằng dấu phẩy, không dấu cách, tối đa 100 ký tự.
 
-**Description:** chốt 2026-11-28 (bản ngắn, en-US gốc và 8 bản khác). Bản đầy đủ để dán nằm ở `MaketingAssets/ASO/store-listing/<ngôn ngữ>.md`, mục Description (thư mục này không vào git). Đoạn điều khoản gói đăng ký ở cuối file phải nằm cuối Description của **mọi** ngôn ngữ (Guideline 3.1.2).
+**Description:** chốt 2026-11-28 (bản ngắn, en-US gốc và 8 bản khác). Bản đầy đủ để dán nằm ở `MaketingAssets/ASO/store-listing/<ngôn ngữ>.md`, mục Description (thư mục này không vào git). Cuối Description chỉ có hai link Privacy Policy và Terms of Use. Apple chỉ bắt link Terms of Use (EULA, trong Description hoặc ô EULA) và link Privacy Policy (ô Privacy Policy URL); tên gói, thời hạn, giá phải có **trong app** trước nút mua (paywall đã có). Chốt 2026-11-28: Description chỉ kết thúc bằng hai link, không dán đoạn điều khoản. Đoạn điều khoản bên dưới giữ làm **dự phòng**: nếu App Review từ chối vì 3.1.2 thì dán vào cuối Description mọi ngôn ngữ rồi nộp lại.
 
 ## Tên app và tên phụ
 
@@ -77,7 +77,9 @@ Display Name tối đa 35 ký tự, Description tối đa 55. Tên gói đăng k
 | ja | ぬりえブック1冊 | 最大20ページのブック1冊、印刷できます | ぬりえブック3冊 | 最大20ページのブック3冊 |
 | th | สมุดระบายสี 1 เล่ม | สมุด 1 เล่ม สูงสุด 20 หน้า พร้อมพิมพ์ | สมุดระบายสี 3 เล่ม | สมุด 3 เล่ม เล่มละสูงสุด 20 หน้า |
 
-## Đoạn điều khoản cuối Description
+## Đoạn điều khoản (dự phòng, chưa dùng)
+
+Chỉ dùng khi App Review từ chối vì Guideline 3.1.2. Xem ghi chú Description ở đầu file.
 
 Giá trong đoạn này là giá Mỹ; Apple hiện giá theo từng nước trên trang mua, nên giữ câu "Prices may vary by region".
 
