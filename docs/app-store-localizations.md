@@ -7,18 +7,20 @@ Soạn 2026-11-28 cho bản có tiếng Tây Ban Nha, Pháp, Đức, Bồ Đào 
 2. Phiên bản → mỗi ngôn ngữ: Description, Keywords, Promotional Text, ảnh chụp (không bắt buộc, thiếu thì dùng ảnh tiếng Anh).
 3. Mỗi IAP và nhóm đăng ký → Localization: Display Name và Description.
 
-Tiếng Tây Ban Nha và Pháp có hai bản trên App Store (Mexico/Spain, France/Canada). Dán cùng một nội dung cho cả hai; app chỉ có một bản dịch `es` và một bản `fr`.
+Tiếng Tây Ban Nha và Pháp có hai bản trên App Store (Mexico/Spain, France/Canada). App chỉ có một bản dịch `es` và một bản `fr`. Tiếng Pháp dán cùng nội dung cho cả hai. Tiếng Tây Ban Nha thì **tách Name, Subtitle, Keywords** (2026-11-28): Mexico và Tây Ban Nha tìm bằng những cụm khác nhau ("fotos para colorear", "imagen a dibujo" chỉ có ở Mexico; "foto para colorear", "pasar foto a dibujo" chỉ có ở Tây Ban Nha). Description gần như giống nhau, chỉ khác vài từ địa phương (agrega/añade, video/vídeo); bản đầy đủ ở `MaketingAssets/ASO/store-listing/`.
 
 **Keywords** chỉ đổi được khi gửi phiên bản mới. Đây là bản đầu, chưa kiểm bằng search hints của từng nước. Apple ghép chữ từ Name, Subtitle và Keywords, nên Keywords không lặp chữ đã có ở hai ô kia. Viết liền, cách nhau bằng dấu phẩy, không dấu cách, tối đa 100 ký tự.
 
-**Description:** chưa soạn vì repo chưa có bản tiếng Anh. Dán bản tiếng Anh đang dùng vào đây, mình dịch sang 6 ngôn ngữ. Đoạn điều khoản gói đăng ký ở cuối file phải nằm cuối Description của **mọi** ngôn ngữ (Guideline 3.1.2).
+**Description:** chốt 2026-11-28 (bản ngắn, en-US gốc và 8 bản khác). Bản đầy đủ để dán nằm ở `MaketingAssets/ASO/store-listing/<ngôn ngữ>.md`, mục Description (thư mục này không vào git). Đoạn điều khoản gói đăng ký ở cuối file phải nằm cuối Description của **mọi** ngôn ngữ (Guideline 3.1.2).
 
 ## Tên app và tên phụ
 
 | | Name (≤ 30) | Subtitle (≤ 30) |
 |---|---|---|
-| en | Colorkin: Photo Coloring Book | Custom Kids Pages & Book Maker |
-| es | Colorkin: Fotos para colorear | Libro personalizado para niños |
+| en-US | Colorkin: Photo Coloring Book | Printable Pages & Book Maker |
+| en-GB, en-AU, en-CA | Colorkin: Photo Colouring Book | Printable Pages & Book Maker |
+| es-MX | Colorkin: Fotos para colorear | Foto a dibujo y libro infantil |
+| es-ES | Colorkin: Dibujo para colorear | Tu foto en libro para niños |
 | fr | Colorkin : Coloriage photo | Pages et livres pour enfants |
 | de | Colorkin: Foto-Malbuch | Ausmalbilder & Buch für Kinder |
 | pt-BR | Colorkin: Fotos para colorir | Livro personalizado infantil |
@@ -29,7 +31,10 @@ Tiếng Tây Ban Nha và Pháp có hai bản trên App Store (Mexico/Spain, Fran
 
 | | Keywords |
 |---|---|
-| es | dibujo,familia,mascota,imprimir,regalo,nombre,niño,bebé,contorno,boceto,caricatura,arte,pintar |
+| en-US | kids,photos,picture,turn,line,art,drawing,sketch,ai,create,family,pet,toddler,gift,name,sheets |
+| en-GB, en-AU, en-CA | coloring,kids,photos,picture,turn,line,art,drawing,sketch,ai,create,family,pet,toddler,gift,name |
+| es-MX | convertir,imagen,crear,hacer,dibujos,pintar,imprimir,niños,familia,mascota,regalo,nombre,caricatura |
+| es-ES | convertir,pasar,fotos,dibujos,pintar,imprimir,caricatura,familia,mascota,regalo,nombre,crear |
 | fr | dessin,famille,animal,imprimer,cadeau,prénom,bébé,contour,croquis,art,peinture,crayon,personnalisé |
 | de | Malvorlage,Familie,Haustier,drucken,Geschenk,Name,Baby,Umriss,Skizze,Zeichnung,Kunst,personalisiert |
 | pt-BR | desenho,família,pet,imprimir,presente,nome,bebê,contorno,esboço,arte,pintar,giz,personalizado |

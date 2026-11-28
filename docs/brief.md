@@ -75,6 +75,8 @@ Gợi ý tìm kiếm của Apple (MZSearchHints) và 10 kết quả đầu (iTun
 
 Đề xuất (chờ user chốt): tên `Colorkin: Photo Coloring Book` (29 ký tự), subtitle `Custom Kids Pages & Book Maker` (30), keywords `picture,family,pet,personalized,printable,line,art,sketch,drawing,turn,gift,name,outline,toddler` (96). Apple ghép chữ từ cả ba ô, nên không lặp chữ đã có trong tên và subtitle. "Colorkin" và "Doodlekin" chưa thấy app nào dùng; "Crayonly", "Kinbook", "Little Lines", "Pagekin" đã có. Kiểm nhãn hiệu trước khi chốt.
 
+**Cập nhật 2026-11-28 (sau khi tra lại search hints):** subtitle đổi thành `Printable Pages & Book Maker` ("custom coloring" không có lượt tìm, "printable coloring pages" có lượt tìm và cạnh tranh yếu); keywords en-US `kids,photos,picture,turn,line,art,drawing,sketch,ai,create,family,pet,toddler,gift,name,sheets`. Bản đầy đủ và các ngôn ngữ khác: [app-store-localizations.md](app-store-localizations.md).
+
 ## 4. Cách tạo tranh
 
 ### 4.0 Kết quả R&D 2026-11-24 (tạm chốt, dùng mục này khi bắt đầu làm)
