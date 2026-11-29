@@ -23,6 +23,11 @@ enum AppLinks {
     /// The Privacy Policy URL on the App Store page; site/privacy.html is the
     /// source (docs/privacy.md).
     static let privacy = URL(string: "https://luongcongtoan.github.io/coloringbook/privacy.html")!
+    /// The App Store's write-a-review page (App ID 6840247039), for "Rate
+    /// Colorkin" in Grown-ups. Apple's rating dialog (ReviewPrompt) needs no
+    /// ID, shows at most three times a year and iOS may skip it; this link
+    /// always works.
+    static let review = URL(string: "https://apps.apple.com/app/id6840247039?action=write-review")!
 }
 
 /// Everything about paying: products, purchases, and what the user owns.

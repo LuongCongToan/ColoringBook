@@ -280,6 +280,8 @@ struct SettingsView: View {
                         divider
                         row(String(localized: "Help & contact"), symbol: "questionmark.circle") { openURL(AppLinks.support) }
                         divider
+                        row(String(localized: "Rate Colorkin"), symbol: "star") { openURL(AppLinks.review) }
+                        divider
                         row(String(localized: "Privacy policy"), symbol: "hand.raised") { openURL(AppLinks.privacy) }
                         divider
                         row(String(localized: "Terms of use"), symbol: "doc.text") { openURL(AppLinks.terms) }
