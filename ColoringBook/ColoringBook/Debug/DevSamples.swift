@@ -15,8 +15,10 @@ struct SamplePage: Identifiable, Hashable {
 enum DevSamples {
     static func pages() -> [SamplePage] {
         #if DEBUG && targetEnvironment(simulator)
+        // Store screenshots show the app as people get it: no R&D samples.
+        if Showcase.folder != nil { return [] }
         // This file is ColoringBook/ColoringBook/Debug/DevSamples.swift.
-        let folder = URL(fileURLWithPath: #filePath)
+        let folder = Showcase.folder ?? URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent()  // Debug
             .deletingLastPathComponent()  // ColoringBook (sources)
             .deletingLastPathComponent()  // ColoringBook (project)

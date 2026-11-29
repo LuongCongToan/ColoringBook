@@ -1,0 +1,10 @@
+{
+ "order": ["1-result", "3-coloring", "4-cover", "5-page", "6-pdf", "2-style", "7-home"],
+ "en": ["Turn family photos into coloring pages", "Color with brushes, stickers & frames", "Make a book with your child's name", "Flip through it like a real book", "Print it at home in minutes", "Pick a style: cartoon, chibi or sketch", "All their pages and books in one place"],
+ "es": ["Convierte tus fotos familiares en dibujos para colorear", "Colorea con pinceles, stickers y marcos", "Crea un libro con el nombre de tu hijo", "Hojéalo como un libro de verdad", "Imprímelo en casa en minutos", "Elige un estilo: cómic, chibi o boceto", "Todas sus páginas y libros en un solo lugar"],
+ "fr": ["Transforme tes photos de famille en coloriages", "Colorie avec pinceaux, stickers et cadres", "Crée un livre au prénom de ton enfant", "Feuillette-le comme un vrai livre", "Imprime-le à la maison en quelques minutes", "Choisis un style : BD, chibi ou croquis", "Toutes ses pages et ses livres au même endroit"],
+ "de": ["Verwandle Familienfotos in Ausmalbilder", "Male mit Pinseln, Stickern und Rahmen", "Ein Malbuch mit dem Namen deines Kindes", "Blättere darin wie in einem echten Buch", "In wenigen Minuten zu Hause ausdrucken", "Wähle einen Stil: Cartoon, Chibi oder Skizze", "Alle Seiten und Bücher an einem Ort"],
+ "pt-BR": ["Transforme fotos da família em desenhos para colorir", "Pinte com pincéis, adesivos e molduras", "Crie um livro com o nome do seu filho", "Folheie como um livro de verdade", "Imprima em casa em poucos minutos", "Escolha um estilo: cartoon, chibi ou esboço", "Todas as páginas e livros em um só lugar"],
+ "ja": ["家族の写真が\nぬりえに変身", "ふで、シール、わくで\n楽しくぬろう", "お子さまの名前入り\nぬりえブック", "本物の本みたいに\nページをめくれる", "おうちですぐに\n印刷できる", "まんが・ちび・スケッチ\nから選べる", "ぬりえもブックも\nまとめて保存"],
+ "th": ["เปลี่ยนรูปครอบครัว\nเป็นภาพระบายสี", "ระบายสีด้วยพู่กัน\nสติกเกอร์ และกรอบ", "ทำสมุดระบายสี\nที่มีชื่อลูก", "พลิกอ่านได้\nเหมือนหนังสือจริง", "พิมพ์ได้เองที่บ้าน\nในไม่กี่นาที", "เลือกสไตล์ได้: การ์ตูน\nชิบิ หรือสเก็ตช์", "เก็บทุกหน้าและทุกเล่ม\nไว้ในที่เดียว"]
+}

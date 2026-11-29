@@ -108,6 +108,14 @@ struct ColoringView: View {
         // Coloring needs every bit of the screen: the tab bar steps aside
         // (it came back over the tools in landscape).
         .onAppear { AppTabs.shared.hideBar("coloring") }
+        #if DEBUG && targetEnvironment(simulator)
+        .task {
+            // `-demoColor` (with -demoCreate): the page colors itself.
+            guard ProcessInfo.processInfo.arguments.contains("-demoColor") else { return }
+            try? await Task.sleep(for: .seconds(1.5))
+            await Showcase.colorAnimated(session)
+        }
+        #endif
         .onDisappear { AppTabs.shared.hideBar("coloring", false) }
         .onAppear {
             #if DEBUG && targetEnvironment(simulator)

@@ -154,6 +154,10 @@ final class StoreModel {
             pro = true
         }
         hasPro = pro
+        #if DEBUG && targetEnvironment(simulator)
+        // `-fakePro`: act as a subscriber, for screenshots of paid screens.
+        if ProcessInfo.processInfo.arguments.contains("-fakePro") { hasPro = true }
+        #endif
     }
 
     /// The signed transaction the Worker verifies before it spends money: an

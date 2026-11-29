@@ -87,12 +87,13 @@ enum DebugBook {
         let sources = makeSources()
         guard !sources.isEmpty else { return nil }
         var options = BookOptions()
-        options.childName = "Mia"
+        options.childName = Showcase.childName(0) ?? "Mia"
         options.layout = .photoFacing
+        if Showcase.manifest != nil { options.coverArt = "garden" }
         let (data, kinds) = BookRenderer.makePDF(pages: sources, options: options)
         let url = FileManager.default.temporaryDirectory.appendingPathComponent("Mia's Coloring Book.pdf")
         guard (try? data.write(to: url)) != nil else { return nil }
-        return BuiltBook(url: url, title: BookStore.title(forChild: "Mia"), kinds: kinds, pictures: sources.count,
+        return BuiltBook(url: url, title: BookStore.title(forChild: options.childName), kinds: kinds, pictures: sources.count,
                          withoutPhoto: sources.filter { $0.photo == nil }.count, options: options)
     }
 
@@ -107,12 +108,15 @@ enum DebugBook {
 
     /// `tempdrawing_img/3nguoi` cropped like a real photo, as JPEG.
     private static func photoJPEG() -> Data? {
-        let folder = URL(fileURLWithPath: #filePath)
+        let folder = Showcase.folder ?? URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent()  // Debug
             .deletingLastPathComponent()  // ColoringBook (sources)
             .deletingLastPathComponent()  // ColoringBook (project)
             .deletingLastPathComponent()  // repo root
             .appendingPathComponent("tempdrawing_img")
+        if let manifest = Showcase.manifest, let data = Showcase.file(manifest.createPhoto) {
+            return try? PhotoPrep.prepare(data, lighten: false).jpeg
+        }
         return ["3nguoi.jpeg", "3nguoi.jpg"].lazy
             .compactMap { try? Data(contentsOf: folder.appendingPathComponent($0)) }.first
             .flatMap { try? PhotoPrep.prepare($0, lighten: false) }?.jpeg

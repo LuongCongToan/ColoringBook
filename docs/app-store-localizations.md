@@ -15,15 +15,20 @@ Tiếng Tây Ban Nha và Pháp có hai bản trên App Store (Mexico/Spain, Fran
 
 ## Tên app và tên phụ
 
+**Hai ngôn ngữ không được dùng y hệt một tên mới** (2026-11-28): App Store Connect báo "the app name you entered is already being used" dù tên là của chính app. Đã gặp ở es-MX/es-ES và en-GB/en-AU. Cách sửa: mỗi ngôn ngữ một cách viết khác (bỏ dấu hai chấm, đảo chữ), giữ nguyên các chữ để không mất từ khoá.
+
 | | Name (≤ 30) | Subtitle (≤ 30) |
 |---|---|---|
 | en-US | Colorkin: Photo Coloring Book | Printable Pages & Book Maker |
-| en-GB, en-AU, en-CA | Colorkin: Photo Colouring Book | Printable Pages & Book Maker |
+| en-GB | Colorkin: Photo Colouring Book | Printable Pages & Book Maker |
+| en-AU | Colorkin Photo Colouring Book | Printable Pages & Book Maker |
+| en-CA | Colorkin: Colouring Photo Book | Printable Pages & Book Maker |
 | es-MX | Colorkin: Fotos para colorear | Foto a dibujo y libro infantil |
 | es-ES | Colorkin: Dibujo para colorear | Tu foto en libro para niños |
-| fr | Colorkin : Coloriage photo | Pages et livres pour enfants |
+| fr | Colorkin : Coloriage photo (fr-CA: `Colorkin: Coloriage photo`, không dấu cách trước hai chấm) | Pages et livres pour enfants |
 | de | Colorkin: Foto-Malbuch | Ausmalbilder & Buch für Kinder |
 | pt-BR | Colorkin: Fotos para colorir | Livro personalizado infantil |
+| pt-PT (chỉ trang store, app dùng bản pt-BR) | Colorkin: Foto em desenho | Livro para colorir e pintar |
 | ja | Colorkin: 写真でぬりえ | 家族の写真から子どものぬりえ本 |
 | th | Colorkin: ระบายสีจากรูปถ่าย | สร้างสมุดระบายสีให้ลูก |
 

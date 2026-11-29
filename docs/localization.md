@@ -1,6 +1,8 @@
 # Ngôn ngữ của app
 
-Từ 2026-11-28 app có 7 ngôn ngữ: tiếng Anh (gốc), Tây Ban Nha (`es`), Pháp (`fr`), Đức (`de`), Bồ Đào Nha Brazil (`pt-BR`), Nhật (`ja`), Thái (`th`). Chữ trên App Store cho 6 ngôn ngữ: [app-store-localizations.md](app-store-localizations.md).
+Từ 2026-11-28 app có 8 ngôn ngữ: tiếng Anh (gốc), Tây Ban Nha (`es`), Pháp (`fr`), Đức (`de`), Bồ Đào Nha Brazil (`pt-BR`), Bồ Đào Nha châu Âu (`pt-PT`), Nhật (`ja`), Thái (`th`).
+
+**Vì sao có `pt-PT` riêng:** `es`, `fr`, `de` không gắn nước nên máy es-MX, fr-CA, de-AT… đều khớp. Còn `pt-BR` gắn với Brazil: máy đặt pt-PT và có thêm tiếng Anh thì iOS chọn tiếng Anh, không chọn pt-BR (đã thử bằng `Bundle.preferredLocalizations`). Bản `pt-PT` chép từ `pt-BR` rồi đổi khoảng 80 chuỗi sang tiếng Bồ Đào Nha (guardar, partilhar, autocolante, "A carregar…", "As minhas páginas", không dùng "você"). Thêm chuỗi mới thì dịch cả hai bản. Chữ trên App Store cho 6 ngôn ngữ: [app-store-localizations.md](app-store-localizations.md).
 
 ## File
 

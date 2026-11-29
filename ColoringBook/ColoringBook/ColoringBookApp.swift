@@ -37,6 +37,7 @@ struct ColoringBookApp: App {
                     if ProcessInfo.processInfo.arguments.contains("-renderLaunchCard") {
                         print("LAUNCH CARD", LaunchSplash.renderLaunchCard()?.path ?? "failed")
                     }
+                    await Showcase.seedIfRequested()
                     await DebugBook.runIfRequested()
                     #endif
                 }
@@ -47,6 +48,16 @@ struct ColoringBookApp: App {
         #if DEBUG && targetEnvironment(simulator)
         if DebugBook.wantsReview, let book = DebugBook.reviewBook() {
             PDFPreviewView(book: book)
+        } else if let index = Showcase.index(after: "-openPage") {
+            // `-openPage N`: My pages' Nth page open for coloring.
+            DebugHomeRoot { ShowcasePageRoot(index: index) }
+        } else if let index = Showcase.index(after: "-openBook") {
+            // `-openBook N`: My books' Nth book in the reader (`-startPage`).
+            NavigationStack {
+                if BookStore.shared.books.indices.contains(index) {
+                    BookReaderView(bookID: BookStore.shared.books[index].id, startPage: DebugBook.startPage)
+                }
+            }
         } else if ProcessInfo.processInfo.arguments.contains("-paywall") {
             // `-paywall`: the paywall on its own, to check its words.
             PaywallView()
@@ -100,6 +111,26 @@ private struct DebugHomeRoot<Content: View>: View {
 /// `-readTestBook`: opens the in-app reader on a freshly made test book,
 /// with a Home button back to the normal app (the reader is the root here,
 /// so there is no Back).
+private struct ShowcasePageRoot: View {
+    let index: Int
+    @State private var page: (art: LineArt, saved: SavedPage, id: UUID)?
+
+    var body: some View {
+        Group {
+            if let page {
+                ColoringView(art: page.art, pageID: page.id, saved: page.saved)
+            } else {
+                ProgressView()
+            }
+        }
+        .task {
+            let pages = PageStore.shared.pages
+            guard pages.indices.contains(index), let (art, saved) = try? await PageStore.shared.load(pages[index].id) else { return }
+            page = (art, saved, pages[index].id)
+        }
+    }
+}
+
 private struct DebugReaderRoot: View {
     @State private var bookID: UUID?
     @State private var home = false

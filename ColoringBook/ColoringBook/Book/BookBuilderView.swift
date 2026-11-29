@@ -96,6 +96,28 @@ struct BookBuilderView: View {
         .onAppear {
             store.refresh()
             #if DEBUG && targetEnvironment(simulator)
+            // `-demoBook`: the App Preview flow: a name typed, a cover
+            // picked, pages tapped in order, then Save book.
+            if ProcessInfo.processInfo.arguments.contains("-demoBook") {
+                Task {
+                    try? await Task.sleep(for: .seconds(2.5))
+                    for ch in Showcase.childName(0) ?? "Mia" {
+                        options.childName.append(ch)
+                        try? await Task.sleep(for: .milliseconds(220))
+                    }
+                    try? await Task.sleep(for: .milliseconds(600))
+                    for cover in ["rainbow", "space", "garden"] {
+                        withAnimation { options.coverArt = cover }
+                        try? await Task.sleep(for: .milliseconds(800))
+                    }
+                    for id in store.pages.prefix(6).map(\.id) {
+                        withAnimation { selected.append(id) }
+                        try? await Task.sleep(for: .milliseconds(450))
+                    }
+                    try? await Task.sleep(for: .seconds(1))
+                    await saveInApp()
+                }
+            }
             // `-openBookBuilder -arrangePages`: the Arrange pages sheet open.
             if ProcessInfo.processInfo.arguments.contains("-arrangePages") {
                 if selected.isEmpty { selected = Array(store.pages.prefix(5).map(\.id)) }

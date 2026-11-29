@@ -131,7 +131,7 @@ nonisolated enum FrameLibrary {
     /// Frames dropped into `tempdrawing_img/` at the repo root, to try new
     /// artwork without adding it to the app.
     private static func devFolderFiles() -> [URL] {
-        let folder = URL(fileURLWithPath: #filePath)
+        let folder = Showcase.folder ?? URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent()  // Coloring
             .deletingLastPathComponent()  // ColoringBook (sources)
             .deletingLastPathComponent()  // ColoringBook (project)

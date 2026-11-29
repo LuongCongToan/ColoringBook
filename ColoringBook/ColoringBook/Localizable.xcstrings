@@ -33,6 +33,12 @@
             "value": "  ·  %lld de %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "  ·  %lld de %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -121,6 +127,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": " Ela também será removida do %lld livro que a usa."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": " Ela também será removida dos %lld livros que a usam."
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -156,6 +180,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Ela também será removida do livro que a usa."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": " Ela também será removida do livro que a usa."
@@ -201,6 +231,12 @@
             "value": " Páginas que não vieram de uma foto mostram só a imagem."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Páginas que não vieram de uma foto mostram só a imagem."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -241,6 +277,12 @@
             "value": " Você pode mudar o layout de uma página dentro do livro."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Pode mudar o layout de uma página dentro do livro."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -276,6 +318,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ / mês"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ / mês"
@@ -321,6 +369,12 @@
             "value": "%@ / ano"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ / ano"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -356,6 +410,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capa %@"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Capa %@"
@@ -401,6 +461,12 @@
             "value": "Linhas em %@"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linhas em %@"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -436,6 +502,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, grátis"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "%@, grátis"
@@ -530,6 +602,24 @@
           }
         },
         "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Resta %lld página de IA no seu livro"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Restam %lld páginas de IA no seu livro"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
           "variations": {
             "plural": {
               "one": {
@@ -653,6 +743,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Resta %lld página de IA nos seus livros"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Restam %lld páginas de IA nos seus livros"
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -754,6 +862,24 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "Restam %lld páginas de IA no seu teste grátis"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Resta %lld página de IA na sua avaliação gratuita"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Restam %lld páginas de IA na sua avaliação gratuita"
                 }
               }
             }
@@ -865,6 +991,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Resta %lld página de IA este mês"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Restam %lld páginas de IA este mês"
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -936,6 +1080,24 @@
           }
         },
         "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld livro selecionado"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld livros selecionados"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
           "variations": {
             "plural": {
               "one": {
@@ -1059,6 +1221,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld marcada"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld marcadas"
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1094,6 +1274,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de %lld páginas de IA usadas no seu livro"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld de %lld páginas de IA usadas no seu livro"
@@ -1139,6 +1325,12 @@
             "value": "%lld de %lld páginas de IA usadas nos seus livros"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de %lld páginas de IA usadas nos seus livros"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1179,6 +1371,12 @@
             "value": "%lld de %lld páginas de IA usadas no seu teste grátis"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de %lld páginas de IA usadas na sua avaliação gratuita"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1214,6 +1412,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de %lld páginas de IA usadas este mês"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld de %lld páginas de IA usadas este mês"
@@ -1325,6 +1529,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld página"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld páginas"
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1396,6 +1618,24 @@
           }
         },
         "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld página selecionada"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld páginas selecionadas"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
           "variations": {
             "plural": {
               "one": {
@@ -1501,6 +1741,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld imagem não tem foto e será impressa sem ela."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld imagens não têm foto e serão impressas sem ela."
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1536,6 +1794,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld imagens · %lld páginas · US Letter · traço: %@"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld imagens · %lld páginas · US Letter · traço: %@"
@@ -1581,6 +1845,12 @@
             "value": "0 páginas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0 páginas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1616,6 +1886,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 livro selecionado"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "1 livro selecionado"
@@ -1661,6 +1937,12 @@
             "value": "1 página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1696,6 +1978,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 página selecionada"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "1 página selecionada"
@@ -1741,6 +2029,12 @@
             "value": "1 imagem não tem foto e será impressa sem ela."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 imagem não tem foto e será impressa sem ela."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1776,6 +2070,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 dias grátis, depois %@ por ano. 60 páginas de IA por mês, livros ilimitados."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "3 dias grátis, depois %@ por ano. 60 páginas de IA por mês, livros ilimitados."
@@ -1821,6 +2121,12 @@
             "value": "60 páginas de IA por mês, livros ilimitados."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 páginas de IA por mês, livros ilimitados."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1856,6 +2162,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 páginas de IA por mês, livros ilimitados. Cobrança mensal."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "60 páginas de IA por mês, livros ilimitados. Cobrança mensal."
@@ -1901,6 +2213,12 @@
             "value": "60 páginas de IA por mês, livros ilimitados. Cobrança anual."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 páginas de IA por mês, livros ilimitados. Cobrança anual."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1941,6 +2259,12 @@
             "value": "Tem um rosto na borda. Uma foto com mais espaço em volta fica melhor."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Há um rosto junto à margem. Uma foto com mais espaço à volta fica melhor."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -1976,6 +2300,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Adicionar"
@@ -2021,6 +2351,12 @@
             "value": "Adicionar palavras"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar palavras"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2056,6 +2392,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar a foto"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Adicionar a foto"
@@ -2101,6 +2443,12 @@
             "value": "Colocar as palavras na página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colocar as palavras na página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2141,6 +2489,12 @@
             "value": "Colocando sorrisos…"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pôr sorrisos…"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2177,6 +2531,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aventura"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Aventura"
@@ -2222,6 +2582,12 @@
             "value": "Todas as páginas foram usadas. Pegue mais para continuar desenhando."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as páginas foram usadas. Obtenha mais para continuar a desenhar."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2262,6 +2628,12 @@
             "value": "As páginas acabaram por enquanto. Tem mais em %@."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As páginas acabaram por agora. Haverá mais a %@."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2298,6 +2670,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Animais"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Animais"
@@ -2343,6 +2721,12 @@
             "value": "Qualquer cor"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qualquer cor"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2378,6 +2762,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Ajustar"
@@ -2423,6 +2813,12 @@
             "value": "Ajustar página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustar página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2458,6 +2854,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Organizar páginas"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Organizar páginas"
@@ -2503,6 +2905,12 @@
             "value": "Ajustar esta página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustar esta página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2538,6 +2946,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Já pintadas"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Já pintadas"
@@ -2583,6 +2997,12 @@
             "value": "Peça a um adulto"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peça a um adulto"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2618,6 +3038,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Voltar"
@@ -2664,6 +3090,12 @@
             "value": "Balões"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balões"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2700,6 +3132,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urso"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Urso"
@@ -2745,6 +3183,12 @@
             "value": "Antes de desenhar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes de desenhar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2780,6 +3224,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preto"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Preto"
@@ -2825,6 +3275,12 @@
             "value": "Verso em branco"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verso em branco"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2865,6 +3321,12 @@
             "value": "Os versos em branco já estão incluídos, então imprima só de um lado."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os versos em branco já estão incluídos, por isso imprima só de um lado."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2900,6 +3362,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Azul"
@@ -2945,6 +3413,12 @@
             "value": "Livro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Livro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -2980,6 +3454,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Livros"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Livros"
@@ -3025,6 +3505,12 @@
             "value": "Marrom"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Castanho"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3060,6 +3546,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pincel"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Pincel"
@@ -3105,6 +3597,12 @@
             "value": "Tamanho do pincel"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho do pincel"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3145,6 +3643,12 @@
             "value": "Pincéis"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pincéis"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3180,6 +3684,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bolhas"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Bolhas"
@@ -3226,6 +3736,12 @@
             "value": "Borboleta"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borboleta"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3261,6 +3777,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprar 3 livros"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Comprar 3 livros"
@@ -3306,6 +3828,12 @@
             "value": "Comprar livro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprar livro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3341,6 +3869,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Cancelar"
@@ -3386,6 +3920,12 @@
             "value": "Cartoon"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartoon"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3421,6 +3961,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartoon e chibi são feitos pela IA, com linhas mais limpas."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Cartoon e chibi são feitos pela IA, com linhas mais limpas."
@@ -3467,6 +4013,12 @@
             "value": "Gato"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gato"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3502,6 +4054,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trocar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Trocar"
@@ -3547,6 +4105,12 @@
             "value": "Mudar as palavras"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudar as palavras"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3587,6 +4151,12 @@
             "value": "Trocando a moldura"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A trocar a moldura"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3622,6 +4192,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xadrez"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Xadrez"
@@ -3668,6 +4244,12 @@
             "value": "Cerejas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerejas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3703,6 +4285,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chibi"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Chibi"
@@ -3748,6 +4336,12 @@
             "value": "Nome"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3783,6 +4377,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha uma foto da família"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Escolha uma foto da família"
@@ -3828,6 +4428,12 @@
             "value": "Escolhido quando o livro foi criado; não dá para mudar agora."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolhido quando o livro foi criado; já não é possível mudar."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3863,6 +4469,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Limpar"
@@ -3908,6 +4520,12 @@
             "value": "Fechar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -3943,6 +4561,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Cor"
@@ -3988,6 +4612,12 @@
             "value": "Colorir!"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colorir!"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4026,6 +4656,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Me pinte igual à foto!"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinta-me como na foto!"
           }
         },
         "th": {
@@ -4068,6 +4704,12 @@
             "value": "Pinte ou crie uma página primeiro. As páginas que você pinta aparecem em Minhas páginas."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pinte ou crie uma página primeiro. As páginas que pintar aparecem em «As minhas páginas»."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4103,6 +4745,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Páginas para colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Páginas para colorir"
@@ -4148,6 +4796,12 @@
             "value": "Cores"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4183,6 +4837,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir esta página."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível abrir esta página."
@@ -4228,6 +4888,12 @@
             "value": "Não foi possível ler esta página."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler esta página."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4263,6 +4929,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capa"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Capa"
@@ -4308,6 +4980,12 @@
             "value": "Giz de cera"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lápis de cera"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4348,6 +5026,12 @@
             "value": "Criar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4383,6 +5067,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie, leia e imprima"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Crie, leia e imprima"
@@ -4429,6 +5119,12 @@
             "value": "Coroa"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coroa"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4465,6 +5161,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cupcake"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Cupcake"
@@ -4541,6 +5243,24 @@
           }
         },
         "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld livro"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld livros"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
           "variations": {
             "plural": {
               "one": {
@@ -4646,6 +5366,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld livro?"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld livros?"
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4717,6 +5455,24 @@
           }
         },
         "pt-BR": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld página"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld páginas"
+                }
+              }
+            }
+          }
+        },
+        "pt-PT": {
           "variations": {
             "plural": {
               "one": {
@@ -4822,6 +5578,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld página?"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Apagar %lld páginas?"
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4857,6 +5631,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar livro"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Apagar livro"
@@ -4902,6 +5682,12 @@
             "value": "Apagar página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -4937,6 +5723,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar livros selecionados"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Apagar livros selecionados"
@@ -4982,6 +5774,12 @@
             "value": "Apagar páginas selecionadas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar páginas selecionadas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5017,6 +5815,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar este livro?"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Apagar este livro?"
@@ -5062,6 +5866,12 @@
             "value": "Apagar esta página?"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar esta página?"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5102,6 +5912,12 @@
             "value": "Apagar “%@”?"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar “%@”?"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5137,6 +5953,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desmarcar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Desmarcar"
@@ -5183,6 +6005,12 @@
             "value": "Dinossauros"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dinossauros"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5224,6 +6052,12 @@
             "value": "Cachorro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cão"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5259,6 +6093,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -5304,6 +6144,12 @@
             "value": "Dupla"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dupla"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5342,6 +6188,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Arraste uma alça para redimensionar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arraste uma pega para redimensionar"
           }
         },
         "th": {
@@ -5384,6 +6236,12 @@
             "value": "Arraste uma alça para redimensionar · Use %@ para girar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arraste uma pega para redimensionar · Use %@ para rodar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5419,6 +6277,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arraste para mudar a ordem. Deslize para a esquerda para tirar uma página."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Arraste para mudar a ordem. Deslize para a esquerda para tirar uma página."
@@ -5464,6 +6328,12 @@
             "value": "Desenhar página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desenhar página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5499,6 +6369,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para desenhar páginas, é preciso ter o Pro ou um livro de colorir."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Para desenhar páginas, é preciso ter o Pro ou um livro de colorir."
@@ -5544,6 +6420,12 @@
             "value": "Estilo do desenho"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estilo do desenho"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5582,6 +6464,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Desenhando os contornos…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A desenhar os contornos…"
           }
         },
         "th": {
@@ -5624,6 +6512,12 @@
             "value": "Desenhando sua página para colorir"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A desenhar a sua página para colorir"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5659,6 +6553,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Editar"
@@ -5704,6 +6604,12 @@
             "value": "Editar livro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar livro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5739,6 +6645,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Borracha"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Borracha"
@@ -5784,6 +6696,12 @@
             "value": "Tamanho da borracha"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho da borracha"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5824,6 +6742,12 @@
             "value": "GRÁTIS"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRÁTIS"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5859,6 +6783,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balde"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Balde"
@@ -5905,6 +6835,12 @@
             "value": "Flor"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flor"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -5940,6 +6876,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flores"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Flores"
@@ -5985,6 +6927,12 @@
             "value": "Moldura"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moldura"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6020,6 +6968,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Molduras"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Molduras"
@@ -6065,6 +7019,12 @@
             "value": "Novas para pintar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novas para pintar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6105,6 +7065,12 @@
             "value": "Da sua foto favorita"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Da sua foto favorita"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6140,6 +7106,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bem divertido"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Bem divertido"
@@ -6186,6 +7158,12 @@
             "value": "Jardim"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jardim"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6222,6 +7200,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presente"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Presente"
@@ -6267,6 +7251,12 @@
             "value": "Glitter"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purpurina"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6305,6 +7295,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cinza"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinzento"
           }
         },
         "th": {
@@ -6347,6 +7343,12 @@
             "value": "Verde"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6382,6 +7384,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adultos"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Adultos"
@@ -6428,6 +7436,12 @@
             "value": "Coração"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coração"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6463,6 +7477,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corações"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Corações"
@@ -6508,6 +7528,12 @@
             "value": "Ajuda"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuda"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6546,6 +7572,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajuda e contato"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuda e contacto"
           }
         },
         "th": {
@@ -6588,6 +7620,12 @@
             "value": "Início"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Início"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6623,6 +7661,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar página"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Importar página"
@@ -6669,6 +7713,12 @@
             "value": "Lavanda"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lavanda"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6704,6 +7754,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vamos colorir!"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Vamos colorir!"
@@ -6749,6 +7805,12 @@
             "value": "Verde-claro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde-claro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6784,6 +7846,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor da linha"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Cor da linha"
@@ -6829,6 +7897,12 @@
             "value": "Carregando"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A carregar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6869,6 +7943,12 @@
             "value": "Carregando…"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A carregar…"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6904,6 +7984,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feito com Colorkin"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Feito com Colorkin"
@@ -6949,6 +8035,12 @@
             "value": "Criar um livro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar um livro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -6984,6 +8076,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar um livro de colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Criar um livro de colorir"
@@ -7029,6 +8127,12 @@
             "value": "Criar uma página para colorir"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar uma página para colorir"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7064,6 +8168,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie mais páginas para colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Crie mais páginas para colorir"
@@ -7109,6 +8219,12 @@
             "value": "Crie algo mágico!"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie algo mágico!"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7147,6 +8263,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Abrindo espaço para as cores…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A abrir espaço para as cores…"
           }
         },
         "th": {
@@ -7189,6 +8311,12 @@
             "value": "Criando o PDF…"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A criar o PDF…"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7227,6 +8355,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Criando o vídeo…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A criar o vídeo…"
           }
         },
         "th": {
@@ -7269,6 +8403,12 @@
             "value": "Gerenciar assinatura"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerir subscrição"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7309,6 +8449,12 @@
             "value": "Canetinha"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marcador"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7345,6 +8491,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Médio"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Médio"
@@ -7391,6 +8543,12 @@
             "value": "Lua"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lua"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7429,6 +8587,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Meu livro de colorir"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O meu livro de colorir"
           }
         },
         "th": {
@@ -7471,6 +8635,12 @@
             "value": "Meus livros"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os meus livros"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7511,6 +8681,12 @@
             "value": "Minha página para colorir"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A minha página para colorir"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7546,6 +8722,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biblioteca"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Biblioteca"
@@ -7591,6 +8773,12 @@
             "value": "Minhas páginas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As minhas páginas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7626,6 +8814,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul-marinho"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Azul-marinho"
@@ -7671,6 +8865,12 @@
             "value": "Neon"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neon"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7706,6 +8906,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Novo"
@@ -7751,6 +8957,12 @@
             "value": "Novo livro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo livro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7786,6 +8998,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova página"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Nova página"
@@ -7831,6 +9049,12 @@
             "value": "Próxima página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próxima página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7869,6 +9093,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ainda não há livros. Crie um com as páginas que você pintou."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há livros. Crie um com as páginas que pintou."
           }
         },
         "th": {
@@ -7911,6 +9141,12 @@
             "value": "Sem conexão. Verifique a internet e tente de novo. Nenhuma página foi usada."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem ligação. Verifique a internet e tente novamente. Nenhuma página foi usada."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -7946,6 +9182,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem moldura"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Sem moldura"
@@ -7991,6 +9233,12 @@
             "value": "Nenhuma compra anterior encontrada nesta Conta Apple."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma compra anterior encontrada nesta Conta Apple."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8026,6 +9274,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agora não"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Agora não"
@@ -8071,6 +9325,12 @@
             "value": "OK"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8106,6 +9366,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK, desenhar página"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "OK, desenhar página"
@@ -8152,6 +9418,12 @@
             "value": "Oceano"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oceano"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8187,6 +9459,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um livro de colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Um livro de colorir"
@@ -8232,6 +9510,12 @@
             "value": "Uma imagem em cada página."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma imagem em cada página."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8267,6 +9551,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compra única: um livro de até 20 páginas, pronto para imprimir."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Compra única: um livro de até 20 páginas, pronto para imprimir."
@@ -8310,6 +9600,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Compra única: três livros de até 20 páginas cada, para irmãos ou para presentear."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compra única: três livros de até 20 páginas cada, para irmãos ou para oferecer."
           }
         },
         "th": {
@@ -8400,6 +9696,24 @@
             }
           }
         },
+        "pt-PT": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Só %lld imagem. Com 5 a 20, o livro fica mais bonito."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Só %lld imagens. Com 5 a 20, o livro fica mais bonito."
+                }
+              }
+            }
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8435,6 +9749,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Só 1 imagem. Com 5 a 20, o livro fica mais bonito."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Só 1 imagem. Com 5 a 20, o livro fica mais bonito."
@@ -8480,6 +9800,12 @@
             "value": "Abrindo a página…"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A abrir a página…"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8515,6 +9841,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre para colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Abre para colorir"
@@ -8560,6 +9892,12 @@
             "value": "Laranja"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laranja"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8595,6 +9933,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outra cor"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Outra cor"
@@ -8640,6 +9984,12 @@
             "value": "Outra cor de linha"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outra cor de linha"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8680,6 +10030,12 @@
             "value": "Prévia do PDF"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pré-visualização do PDF"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8715,6 +10071,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página %lld"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Página %lld"
@@ -8760,6 +10122,12 @@
             "value": "Página %lld de %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página %lld de %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8800,6 +10168,12 @@
             "value": "Página %lld, salva em %@"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página %lld, guardada em %@"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8835,6 +10209,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Layout da página"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Layout da página"
@@ -8880,6 +10260,12 @@
             "value": "Página, escolhida como número %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página, escolhida como número %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8915,6 +10301,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página, não escolhida"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Página, não escolhida"
@@ -8960,6 +10352,12 @@
             "value": "Páginas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Páginas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -8995,6 +10393,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Páginas no livro"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Páginas no livro"
@@ -9040,6 +10444,12 @@
             "value": "As páginas que você pinta aparecem aqui."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As páginas que pintar aparecem aqui."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9075,6 +10485,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balde de tinta"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Balde de tinta"
@@ -9121,6 +10537,12 @@
             "value": "Panda"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panda"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9156,6 +10578,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Papel: %lld folhas só frente, ou %lld frente e verso."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Papel: %lld folhas só frente, ou %lld frente e verso."
@@ -9202,6 +10630,12 @@
             "value": "Festa"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Festa"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9242,6 +10676,12 @@
             "value": "Estampas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padrões"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9277,6 +10717,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pêssego"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Pêssego"
@@ -9322,6 +10768,12 @@
             "value": "Cor do lápis"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor do lápis"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9362,6 +10814,12 @@
             "value": "Pessoas e bichinhos, de perto, ficam melhor."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pessoas e animais, de perto, ficam melhor."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9397,6 +10855,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Foto"
@@ -9442,6 +10906,12 @@
             "value": "Foto %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9477,6 +10947,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto + página"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Foto + página"
@@ -9522,6 +10998,12 @@
             "value": "Foto da página %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto da página %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9557,6 +11039,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagem"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Imagem"
@@ -9602,6 +11090,12 @@
             "value": "Imagem %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagem %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9637,6 +11131,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosa"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Rosa"
@@ -9682,6 +11182,12 @@
             "value": "Pincel simples"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pincel simples"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9717,6 +11223,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tinta lisa"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Tinta lisa"
@@ -9762,6 +11274,12 @@
             "value": "Planos"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planos"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9800,6 +11318,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível carregar os planos. Verifique a conexão e tente de novo."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível carregar os planos. Verifique a ligação e tente novamente."
           }
         },
         "th": {
@@ -9842,6 +11366,12 @@
             "value": "Use apenas fotos que você tem permissão para usar."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use apenas fotos que tem permissão para usar."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9882,6 +11412,12 @@
             "value": "Bolinhas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pintinhas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -9917,6 +11453,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página anterior"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Página anterior"
@@ -9962,6 +11504,12 @@
             "value": "Imprimir"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imprimir"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10002,6 +11550,12 @@
             "value": "Imprima só de um lado se for pintar com canetinha: as fotos ficariam no verso."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imprima só de um lado se for pintar com marcadores: as fotos ficariam no verso."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10037,6 +11591,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacidade"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Privacidade"
@@ -10082,6 +11642,12 @@
             "value": "Política de privacidade"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Política de privacidade"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10117,6 +11683,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro Mensal"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Pro Mensal"
@@ -10162,6 +11734,12 @@
             "value": "Pro Anual"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro Anual"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10197,6 +11775,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro ativado"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Pro ativado"
@@ -10242,6 +11826,12 @@
             "value": "Os planos Pro são renovados automaticamente, a menos que sejam cancelados com pelo menos 24 horas de antecedência do fim do período atual. O pagamento é cobrado na sua Conta Apple na confirmação ou quando o teste grátis terminar. Gerencie ou cancele quando quiser nos ajustes da sua Conta Apple. O Pro pode ser compartilhado com sua família pelo Compartilhamento Familiar."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os planos Pro são renovados automaticamente, a menos que sejam cancelados pelo menos 24 horas antes do fim do período atual. O pagamento é cobrado na sua Conta Apple na confirmação ou quando a avaliação gratuita terminar. Pode gerir ou cancelar quando quiser nas definições da sua Conta Apple. O Pro pode ser partilhado com a sua família através da Partilha com a família."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10277,6 +11867,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roxo"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Roxo"
@@ -10323,6 +11919,12 @@
             "value": "Coelho"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coelho"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10358,6 +11960,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arco-íris"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Arco-íris"
@@ -10403,6 +12011,12 @@
             "value": "Pincel arco-íris"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pincel arco-íris"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10438,6 +12052,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho do arco-íris"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Tamanho do arco-íris"
@@ -10483,6 +12103,12 @@
             "value": "Vermelho"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vermelho"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10518,6 +12144,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refazer"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Refazer"
@@ -10563,6 +12195,12 @@
             "value": "Remover adesivo"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover autocolante"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10601,6 +12239,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Redefinir"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor"
           }
         },
         "th": {
@@ -10643,6 +12287,12 @@
             "value": "Redimensionar ou girar adesivo"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redimensionar ou rodar autocolante"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10683,6 +12333,12 @@
             "value": "Restaurar compras"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar compras"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10718,6 +12374,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar compras"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Restaurar compras"
@@ -10764,6 +12426,12 @@
             "value": "Foguete"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foguete"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10799,6 +12467,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Página de exemplo %lld"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Página de exemplo %lld"
@@ -10844,6 +12518,12 @@
             "value": "Salvar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10884,6 +12564,12 @@
             "value": "Economize %lld%%"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poupe %lld%%"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -10919,6 +12605,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "PDF"
@@ -10964,6 +12656,12 @@
             "value": "Salvar livro"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar livro"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11002,6 +12700,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Compartilhar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilhar"
           }
         },
         "th": {
@@ -11044,6 +12748,12 @@
             "value": "Salvar página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11082,6 +12792,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Salvar vídeo"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar vídeo"
           }
         },
         "th": {
@@ -11124,6 +12840,12 @@
             "value": "Salva em Minhas páginas"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardada em «As minhas páginas»"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11159,6 +12881,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver tudo"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Ver tudo"
@@ -11204,6 +12932,12 @@
             "value": "Selecionar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecionar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11239,6 +12973,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marcar tudo"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Marcar tudo"
@@ -11284,6 +13024,12 @@
             "value": "Selecionar livros"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecionar livros"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11319,6 +13065,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecionar páginas"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Selecionar páginas"
@@ -11364,6 +13116,12 @@
             "value": "Seleciona esta página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleciona esta página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11402,6 +13160,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ajustes para adultos"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definições para adultos"
           }
         },
         "th": {
@@ -11444,6 +13208,12 @@
             "value": "Compartilhar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilhar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11484,6 +13254,12 @@
             "value": "Apontando os lápis…"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A afiar os lápis…"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11519,6 +13295,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar página inteira"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Mostrar página inteira"
@@ -11564,6 +13346,12 @@
             "value": "Simples"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simples"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11599,6 +13387,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linhas simples"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Linhas simples"
@@ -11644,6 +13438,12 @@
             "value": "Tamanho %lld de %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho %lld de %lld"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11679,6 +13479,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esboço"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Esboço"
@@ -11724,6 +13530,12 @@
             "value": "Azul-celeste"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul-celeste"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11759,6 +13571,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto pequena"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Foto pequena"
@@ -11804,6 +13622,12 @@
             "value": "Algo deu errado ao desenhar. Tente de novo daqui a pouco. Nenhuma página foi usada."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo correu mal ao desenhar. Tente novamente daqui a pouco. Nenhuma página foi usada."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11839,6 +13663,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Som ao virar a página"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Som ao virar a página"
@@ -11885,6 +13715,12 @@
             "value": "Espaço"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espaço"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -11920,6 +13756,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spray"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Spray"
@@ -11966,6 +13808,12 @@
             "value": "Estrela"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estrela"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12001,6 +13849,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estrelas"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Estrelas"
@@ -12046,6 +13900,12 @@
             "value": "Começar teste grátis"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Começar avaliação gratuita"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12084,6 +13944,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adesivo"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autocolante"
           }
         },
         "th": {
@@ -12126,6 +13992,12 @@
             "value": "Adesivos"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autocolantes"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12162,6 +14034,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morango"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Morango"
@@ -12207,6 +14085,12 @@
             "value": "Listras"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riscas"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12247,6 +14131,12 @@
             "value": "Assinar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subscrever"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12283,6 +14173,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sol"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Sol"
@@ -12329,6 +14225,12 @@
             "value": "Doces"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doces"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12364,6 +14266,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bege"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Bege"
@@ -12409,6 +14317,12 @@
             "value": "Toque na ordem que quiser\n5–20 páginas ficam melhor"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na ordem que quiser\n5–20 páginas ficam melhor"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12444,6 +14358,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque na página para colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Toque na página para colorir"
@@ -12489,6 +14409,12 @@
             "value": "Toque para selecionar · Arraste para mover"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toque para selecionar · Arraste para mover"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12527,6 +14453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Termos de uso"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termos de utilização"
           }
         },
         "th": {
@@ -12569,6 +14501,12 @@
             "value": "Termos de uso"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termos de utilização"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12604,6 +14542,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Texto"
@@ -12649,6 +14593,12 @@
             "value": "Não foi possível verificar essa compra."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível verificar esta compra."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12689,6 +14639,12 @@
             "value": "Não foi possível acessar a App Store. Verifique a conexão e tente de novo."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível aceder à App Store. Verifique a ligação e tente novamente."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12724,6 +14680,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fim"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Fim"
@@ -12769,6 +14731,12 @@
             "value": "Não foi possível salvar o PDF."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível guardar o PDF."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12807,6 +14775,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O livro recebe cópias novas, sem pintura, para seu filho pintar de novo. Minhas páginas continuam como estão."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O livro recebe cópias novas, sem pintura, para o seu filho pintar novamente. «As minhas páginas» ficam como estão."
           }
         },
         "th": {
@@ -12849,6 +14823,12 @@
             "value": "O livro mostra as páginas como estão pintadas agora. Pintar uma página no livro também a pinta em Minhas páginas."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O livro mostra as páginas como estão pintadas agora. Pintar uma página no livro também a pinta em «As minhas páginas»."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12884,6 +14864,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A pintura não poderá ser recuperada."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "A pintura não poderá ser recuperada."
@@ -12929,6 +14915,12 @@
             "value": "Não foi possível abrir as páginas deste livro."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir as páginas deste livro."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -12967,6 +14959,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "As páginas continuam em Minhas páginas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As páginas continuam em «As minhas páginas»."
           }
         },
         "th": {
@@ -13009,6 +15007,12 @@
             "value": "A foto em uma página e a imagem para colorir na seguinte."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A foto numa página e a imagem para colorir na seguinte."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13044,6 +15048,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A imagem com a foto no cantinho, como um retrato instantâneo."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "A imagem com a foto no cantinho, como um retrato instantâneo."
@@ -13089,6 +15099,12 @@
             "value": "Não foi possível criar o vídeo. Tente de novo."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível criar o vídeo. Tente novamente."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13125,6 +15141,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grosso"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Grosso"
@@ -13171,6 +15193,12 @@
             "value": "Fino"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fino"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13211,6 +15239,12 @@
             "value": "Não foi possível abrir esta página. Tente desenhá-la de novo."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir esta página. Tente desenhá-la novamente."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13246,6 +15280,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível desenhar esta foto. Tente outra foto."
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Não foi possível desenhar esta foto. Tente outra foto."
@@ -13291,6 +15331,12 @@
             "value": "Não foi possível ler esta foto. Tente outra."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler esta foto. Tente outra."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13326,6 +15372,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Três livros de colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Três livros de colorir"
@@ -13371,6 +15423,12 @@
             "value": "Mini e fofo"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mini e fofinho"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13409,6 +15467,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Para transformar sua foto em uma página para colorir, ela é enviada ao nosso servidor e ao nosso serviço de desenho com IA. Nosso servidor não guarda a foto."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para transformar a sua foto numa página para colorir, esta é enviada para o nosso servidor e para o nosso serviço de desenho com IA. O nosso servidor não guarda a foto."
           }
         },
         "th": {
@@ -13451,6 +15515,12 @@
             "value": "Tentar de novo"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tentar novamente"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13486,6 +15556,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver em cartoon"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Ver em cartoon"
@@ -13531,6 +15607,12 @@
             "value": "Ver em chibi"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver em chibi"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13566,6 +15648,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimente"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Experimente"
@@ -13611,6 +15699,12 @@
             "value": "Experimentar outro estilo usa mais uma página."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimentar outro estilo usa mais uma página."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13649,6 +15743,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Girar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rodar"
           }
         },
         "th": {
@@ -13691,6 +15791,12 @@
             "value": "Transforme fotos da família em páginas, monte livros com o nome do seu filho e imprima."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transforme fotos da família em páginas, crie livros com o nome do seu filho e imprima-os."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13726,6 +15832,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turquesa"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Turquesa"
@@ -13771,6 +15883,12 @@
             "value": "Digite um nome…"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escreva um nome…"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13806,6 +15924,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desfazer"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Desfazer"
@@ -13852,6 +15976,12 @@
             "value": "Unicórnio"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unicórnio"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13887,6 +16017,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar livro"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Atualizar livro"
@@ -13932,6 +16068,12 @@
             "value": "Usar %@"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar %@"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -13967,6 +16109,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vídeo"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Vídeo"
@@ -14012,6 +16160,12 @@
             "value": "Aguardando aprovação. O desenho é liberado assim que for aprovado."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A aguardar aprovação. O desenho é desbloqueado assim que for aprovado."
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14047,6 +16201,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quanto é %lld × %lld?"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Quanto é %lld × %lld?"
@@ -14092,6 +16252,12 @@
             "value": "Branco"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Branco"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14127,6 +16293,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palavras"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Palavras"
@@ -14172,6 +16344,12 @@
             "value": "Palavras na página"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palavras na página"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14207,6 +16385,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palavras para adicionar"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Palavras para adicionar"
@@ -14252,6 +16436,12 @@
             "value": "Amarelo"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amarelo"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14292,6 +16482,12 @@
             "value": "Sua página\nestá pronta!"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A sua página\nestá pronta!"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14327,6 +16523,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zigue-zague"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Zigue-zague"
@@ -14372,6 +16574,12 @@
             "value": "Ampliar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ampliar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14407,6 +16615,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reduzir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Reduzir"
@@ -14459,6 +16673,12 @@
             "value": "Ordenar"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordenar"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14501,6 +16721,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Livro de colorir de %@"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Livro de colorir de %@"
@@ -14553,6 +16779,12 @@
             "value": "Meu"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O meu"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14595,6 +16827,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Livro de colorir"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "Livro de colorir"
@@ -14647,6 +16885,12 @@
             "value": "livro de colorir"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "livro de colorir"
+          }
+        },
         "th": {
           "stringUnit": {
             "state": "translated",
@@ -14689,6 +16933,12 @@
           }
         },
         "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "de %@"
+          }
+        },
+        "pt-PT": {
           "stringUnit": {
             "state": "translated",
             "value": "de %@"

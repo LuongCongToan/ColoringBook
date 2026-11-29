@@ -18,6 +18,7 @@
         "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistre les vidéos de tes cahiers de coloriage dans tes photos." } },
         "ja" : { "stringUnit" : { "state" : "translated", "value" : "ぬりえブックの動画を写真に保存します。" } },
         "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Salva os vídeos dos seus livros de colorir nas suas fotos." } },
+        "pt-PT" : { "stringUnit" : { "state" : "translated", "value" : "Guarda os vídeos dos seus livros de colorir nas suas fotografias." } },
         "th" : { "stringUnit" : { "state" : "translated", "value" : "บันทึกวิดีโอสมุดระบายสีของคุณลงในรูปภาพ" } }
       }
     }

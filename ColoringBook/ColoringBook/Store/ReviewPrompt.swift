@@ -32,6 +32,10 @@ enum ReviewPrompt {
 
     /// Asks a moment later (after the screen has settled), if it is due.
     static func askIfDue(_ requestReview: RequestReviewAction) {
+        #if DEBUG && targetEnvironment(simulator)
+        // Never in store screenshots and previews (showcase data).
+        if Showcase.folder != nil { return }
+        #endif
         let defaults = UserDefaults.standard
         let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
         guard defaults.integer(forKey: scoreKey) >= needed,

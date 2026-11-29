@@ -20,17 +20,22 @@ struct SimulatedPageGenerator: PageGenerating {
         // Behave like the Worker about paying when StoreKit is there to test
         // with (launched from Xcode with Products.storekit). Launched any other
         // way the Simulator has no products, and the flow goes on regardless.
-        if StoreModel.shared.isAvailable, await StoreModel.shared.currentJWS() == nil {
+        if StoreModel.shared.isAvailable, !StoreModel.shared.hasPro, await StoreModel.shared.currentJWS() == nil {
             throw GenerationError.notEntitled
         }
         try await Task.sleep(for: Self.delay)
         // This file is ColoringBook/ColoringBook/Debug/SimulatedPageGenerator.swift.
-        let folder = URL(fileURLWithPath: #filePath)
+        let folder = Showcase.folder ?? URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent()  // Debug
             .deletingLastPathComponent()  // ColoringBook (sources)
             .deletingLastPathComponent()  // ColoringBook (project)
             .deletingLastPathComponent()  // repo root
             .appendingPathComponent("tempdrawing_img")
+        // Showcase data: its own cartoon and chibi page.
+        if let manifest = Showcase.manifest,
+           let data = Showcase.file(style == .chibi ? manifest.createChibi : manifest.createCartoon) {
+            return GeneratedPage(imageData: data, style: style, remaining: 42)
+        }
         guard let name = Self.pages[style],
               let data = try? Data(contentsOf: folder.appendingPathComponent(name)) else {
             throw GenerationError.server

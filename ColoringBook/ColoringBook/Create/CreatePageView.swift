@@ -172,9 +172,14 @@ struct CreatePageView: View {
             style = ProcessInfo.processInfo.arguments.contains("-cartoon") ? .cartoon : .sketch
             // `-noDraw`: stop at the choosing screen, photo in place.
             if ProcessInfo.processInfo.arguments.contains("-noDraw") { return }
+            // `-demoCreate`: the App Preview flow, paced for a viewer:
+            // the photo, Draw, the result, then coloring (-demoColor).
+            let demo = ProcessInfo.processInfo.arguments.contains("-demoCreate")
+            if demo { try? await Task.sleep(for: .seconds(3)) }
             await draw()
+            if demo { try? await Task.sleep(for: .seconds(3)) }
             // `-sketchTest -openColor`: straight on to coloring it.
-            if ProcessInfo.processInfo.arguments.contains("-openColor"), case .done(let page, _) = phase {
+            if ProcessInfo.processInfo.arguments.contains("-openColor") || demo, case .done(let page, _) = phase {
                 await openColoring(page)
             }
         }

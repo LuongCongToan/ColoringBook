@@ -30,6 +30,10 @@ struct BookReaderView: View {
     @State private var makingVideo = false
     @State private var videoProgress = 0.0
     @State private var video: SharedVideo?
+    #if DEBUG && targetEnvironment(simulator)
+    /// `-curlShot`: a still of the page half turned, for a store screenshot.
+    @State private var curlShot: UIImage?
+    #endif
     @Environment(\.requestReview) private var requestReview
 
     // Reader design (rawassets/ColoringBook-Reader-Assets, 2026-11-27).
@@ -184,6 +188,26 @@ struct BookReaderView: View {
             pages.refresh()
             if index == 0 && startPage > 0 { index = min(startPage, sheets.count - 1) }
             #if DEBUG && targetEnvironment(simulator)
+            // `-demoFlip`: the App Preview flow: the pages turn on their own.
+            if ProcessInfo.processInfo.arguments.contains("-demoFlip") {
+                Task {
+                    try? await Task.sleep(for: .seconds(4))
+                    while index < sheets.count - 1 {
+                        withAnimation { index += 1 }
+                        try? await Task.sleep(for: .seconds(1.9))
+                    }
+                }
+            }
+            // `-curlShot [progress]`: the page held half turned from its
+            // bottom corner (UIKit's curl cannot be paused mid-turn).
+            if ProcessInfo.processInfo.arguments.contains("-curlShot") {
+                Task {
+                    try? await Task.sleep(for: .seconds(3))
+                    let front = await image(at: index), next = await image(at: index + 1)
+                    let progress = Showcase.number(after: "-curlShot") ?? 0.4
+                    curlShot = Showcase.curl(front, next, progress: progress)
+                }
+            }
             // `-arrangePage`: open Arrange on the start page, once pages load.
             if ProcessInfo.processInfo.arguments.contains("-arrangePage"), arranging == nil {
                 Task {
@@ -214,6 +238,9 @@ struct BookReaderView: View {
                   sounds: book?.pageSounds ?? true)
             // Exactly one sheet: nothing around the paper to curl.
             .aspectRatio(CurlPageController.sheetRatio, contentMode: .fit)
+            #if DEBUG && targetEnvironment(simulator)
+            .overlay { if let curlShot { Image(uiImage: curlShot).resizable() } }
+            #endif
             .shadow(color: .black.opacity(0.22), radius: 10, y: 4)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
@@ -533,7 +560,7 @@ struct BookReaderView: View {
     private func savePDF() async {
         guard let book else { return }
         // Exporting a book is a paid feature (brief 5): Pro or a book.
-        if StoreModel.shared.isAvailable, await StoreModel.shared.currentJWS() == nil {
+        if StoreModel.shared.isAvailable, !StoreModel.shared.hasPro, await StoreModel.shared.currentJWS() == nil {
             showPlans = true
             return
         }
