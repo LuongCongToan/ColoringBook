@@ -111,6 +111,11 @@ Chuyển từ [polish-plan.md](polish-plan.md) ngày 2026-11-28, giữ nguyên s
 91. ~~P3 · Arrange~~ — Tiêu đề bị cắt "Arrange p…" giữa Cancel và Done; điện thoại hiện "Arrange" (2026-11-28).
 92. ~~P3 · Thẻ kiểu vẽ trên iPad~~ — Hình và chữ to hơn trên cột rộng (2026-11-28).
 
+## iPad, 2026-11-29
+
+31. ~~P2 · Màn chính và My library kéo giãn trên iPad~~ — Lưới trang tự thêm cột, Home tối đa 1100 pt (2026-11-28). Thanh tab tối đa 500 pt và bộ chọn Books/Pages tối đa 500 pt, canh giữa; điện thoại không đổi (hẹp hơn 500 pt; xoay ngang vẫn 600 pt). Home giữ 1100 pt: trên iPad dọc vẫn cân, 6 ô trang một hàng (2026-11-29).
+72. ~~P3 · Màn Grown-ups (iPad)~~ — Thẻ gói (cả khi chỉ có dòng báo lỗi) rộng hết cột như danh sách Help (2026-11-29). Danh sách gói đã hiện trên iPad khi mở bằng simctl.
+
 ## Asset đã vẽ
 
 - AppIcon (thường, tối, một màu)

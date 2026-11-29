@@ -16,13 +16,8 @@ Simulator không kiểm được những việc này.
 
 ## iPad
 
-31. **P2 · Màn chính và My library kéo giãn trên iPad.** Đã xong: lưới trang tự thêm cột (`adaptive(minimum: 150, maximum: 320)`); nội dung Home rộng tối đa 1100 pt; hình trong thẻ lớn to theo bề rộng thẻ. Còn lại:
-    - Thanh tab vẫn rộng hết màn trên iPad dọc (khoảng 990 pt). Giới hạn khoảng 500 pt, canh giữa (`KidTabBar` trong `RootTabView.swift`, hiện chỉ giới hạn 600 pt khi điện thoại xoay ngang).
-    - Bộ chọn Books/Pages ở My library rộng hết màn (khoảng 990 pt). Giới hạn khoảng 500 pt, canh giữa.
-    - Home rộng tối đa 1100 pt, nhiều hơn mức đề nghị 700–800 pt. Chụp lại trên iPad dọc và ngang rồi quyết có thu hẹp không.
 70. **P2 · Màn tô màu xoay ngang (iPad):** đã sửa trong code (thẻ dụng cụ 90 pt, chấm cỡ dưới cột dụng cụ, 2026-11-28). Chưa chụp được vì cờ `-landscape` không xoay được iPad. Kiểm bằng cách xoay iPad thật hoặc chạy từ Xcode.
 71. **P2 · Màn đọc sách xoay ngang (iPad):** bố cục ngang mới (trang cao hết màn, mũi tên hai bên, cột phải có nút) đã kiểm trên iPhone, chưa kiểm trên iPad ngang.
-72. **P3 · Màn Grown-ups (iPad):** thẻ báo lỗi gói (468 pt) hẹp hơn danh sách Help (548 pt): cho rộng bằng nhau. Danh sách gói chưa thử trên iPad vì mở bằng simctl không có StoreKit; thử lại khi chạy từ Xcode.
 
 ## Còn lại trên iPhone
 

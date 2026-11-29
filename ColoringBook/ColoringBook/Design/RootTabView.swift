@@ -178,7 +178,9 @@ struct KidTabBar: View {
         }
         .padding(.horizontal, 6)
         .frame(height: compact ? Self.compactHeight : Self.height)
-        .frame(maxWidth: compact ? 600 : .infinity)
+        // The design's 420 pt bar; on iPad it stays about that wide,
+        // centred, instead of stretching across the screen (polish-plan 31).
+        .frame(maxWidth: compact ? 600 : 500)
         .background(
             RoundedRectangle(cornerRadius: compact ? 27 : 40, style: .continuous)
                 .fill(Color(hex: 0xFEFAF2))
@@ -232,6 +234,8 @@ struct LibraryView: View {
         VStack(spacing: 0) {
             KidSegmented(options: [(Shelf.books, String(localized: "Books"), "IconBooks"), (Shelf.pages, String(localized: "Pages"), "IconPages")],
                          selection: $tabs.libraryShelf)
+                // As wide as on a phone, centred on iPad (polish-plan 31).
+                .frame(maxWidth: 500)
                 .padding(.horizontal, 16.5)
                 .padding(.vertical, 8)
             switch tabs.libraryShelf {
@@ -270,6 +274,9 @@ struct SettingsView: View {
                         sectionTitle(String(localized: "Plans"))
                         PlansPanel(showLinks: false)
                             .padding(16)
+                            // Full width even when it only holds a short
+                            // message, like the cards around it (polish-plan 72).
+                            .frame(maxWidth: .infinity)
                             .background(card)
                     }
                     sectionTitle(String(localized: "Help"))
