@@ -115,6 +115,7 @@ Chuyển từ [polish-plan.md](polish-plan.md) ngày 2026-11-28, giữ nguyên s
 
 31. ~~P2 · Màn chính và My library kéo giãn trên iPad~~ — Lưới trang tự thêm cột, Home tối đa 1100 pt (2026-11-28). Thanh tab tối đa 500 pt và bộ chọn Books/Pages tối đa 500 pt, canh giữa; điện thoại không đổi (hẹp hơn 500 pt; xoay ngang vẫn 600 pt). Home giữ 1100 pt: trên iPad dọc vẫn cân, 6 ô trang một hàng (2026-11-29).
 72. ~~P3 · Màn Grown-ups (iPad)~~ — Thẻ gói (cả khi chỉ có dòng báo lỗi) rộng hết cột như danh sách Help (2026-11-29). Danh sách gói đã hiện trên iPad khi mở bằng simctl.
+94. ~~P3 · Xem trước PDF trên iPad~~ — Nút Print 120 pt đứng cạnh nút Save or share rộng 600 pt; giờ hai nút bằng nhau, cả hàng tối đa 560 pt, canh giữa. Điện thoại không đổi (2026-11-29).
 
 ## Asset đã vẽ
 

@@ -198,7 +198,7 @@ struct PDFPreviewView: View {
             ShareLink(item: book.url) {
                 HStack(spacing: 8) {
                     Image("BtnShare").resizable().scaledToFit().frame(width: 30, height: 30)
-                    Text("Save or share")
+                    Text("Save or share").lineLimit(1).minimumScaleFactor(0.7)
                 }
                 .font(Kid.titleBold(19))
                 .foregroundStyle(Kid.ink)
@@ -211,15 +211,22 @@ struct PDFPreviewView: View {
                 print()
             } label: {
                 Label("Print", systemImage: "printer.fill")
+                    .lineLimit(1)
                     .font(Kid.titleBold(19))
                     .foregroundStyle(Kid.ink)
-                    .frame(minWidth: 120, minHeight: 56)
+                    // iPad: two equal buttons (Print was a 120 pt stub next
+                    // to a 600 pt Save); phone: Save leads, Print beside it.
+                    .frame(minWidth: 120, maxWidth: wide ? .infinity : nil, minHeight: 56)
                     .background(Capsule().fill(Color(hex: 0xEAD7F8)))
                     .overlay(Capsule().strokeBorder(Kid.ink, lineWidth: 2.5))
             }
             .buttonStyle(SquishyStyle())
         }
+        .frame(maxWidth: wide ? 560 : .infinity)
     }
+
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    private var wide: Bool { horizontalSizeClass == .regular }
 
     private func print() {
         let controller = UIPrintInteractionController.shared
