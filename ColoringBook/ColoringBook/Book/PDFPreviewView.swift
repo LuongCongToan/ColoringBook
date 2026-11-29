@@ -191,38 +191,40 @@ struct PDFPreviewView: View {
     // MARK: - Print
 
     /// Save or share, and Print: the one Print (the corner one is gone,
-    /// polish-plan 58).
+    /// polish-plan 58). Two equal pills, the words a little in from the
+    /// rim and shrinking rather than touching it ("Imprimer" ran into the
+    /// edge on phones; on iPad Print was a 120 pt stub beside a 600 pt Save).
     private var buttons: some View {
         HStack(spacing: 12) {
             // Save to Files, Mail, AirDrop, or a print shop's app.
             ShareLink(item: book.url) {
-                HStack(spacing: 8) {
+                pill(fill: Kid.yellow) {
                     Image("BtnShare").resizable().scaledToFit().frame(width: 30, height: 30)
-                    Text("Save or share").lineLimit(1).minimumScaleFactor(0.7)
+                    Text("Save or share").lineLimit(1).minimumScaleFactor(0.6)
                 }
-                .font(Kid.titleBold(19))
-                .foregroundStyle(Kid.ink)
-                .frame(maxWidth: .infinity, minHeight: 56)
-                .background(Capsule().fill(Kid.yellow))
-                .overlay(Capsule().strokeBorder(Kid.ink, lineWidth: 2.5))
             }
             .buttonStyle(SquishyStyle())
             Button {
                 print()
             } label: {
-                Label("Print", systemImage: "printer.fill")
-                    .lineLimit(1)
-                    .font(Kid.titleBold(19))
-                    .foregroundStyle(Kid.ink)
-                    // iPad: two equal buttons (Print was a 120 pt stub next
-                    // to a 600 pt Save); phone: Save leads, Print beside it.
-                    .frame(minWidth: 120, maxWidth: wide ? .infinity : nil, minHeight: 56)
-                    .background(Capsule().fill(Color(hex: 0xEAD7F8)))
-                    .overlay(Capsule().strokeBorder(Kid.ink, lineWidth: 2.5))
+                pill(fill: Color(hex: 0xEAD7F8)) {
+                    Image(systemName: "printer.fill")
+                    Text("Print").lineLimit(1).minimumScaleFactor(0.6)
+                }
             }
             .buttonStyle(SquishyStyle())
         }
         .frame(maxWidth: wide ? 560 : .infinity)
+    }
+
+    private func pill<Content: View>(fill: Color, @ViewBuilder content: () -> Content) -> some View {
+        HStack(spacing: 8) { content() }
+            .font(Kid.titleBold(19))
+            .foregroundStyle(Kid.ink)
+            .padding(.horizontal, 14)
+            .frame(maxWidth: .infinity, minHeight: 56)
+            .background(Capsule().fill(fill))
+            .overlay(Capsule().strokeBorder(Kid.ink, lineWidth: 2.5))
     }
 
     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
