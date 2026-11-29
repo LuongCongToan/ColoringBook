@@ -64,17 +64,21 @@ Subscription Group Display Name: `Colorkin Pro` ở mọi ngôn ngữ.
 
 Display Name tối đa 35 ký tự, Description tối đa 55. Tên gói đăng ký phải có chữ "tháng" hoặc "năm" (xem app-store-products.md).
 
-| | Pro Monthly | Pro Yearly | Mô tả hai gói Pro |
-|---|---|---|---|
-| es | Colorkin Pro mensual | Colorkin Pro anual | 60 páginas con IA al mes y libros ilimitados |
-| fr | Colorkin Pro mensuel | Colorkin Pro annuel | 60 pages IA par mois et livres illimités |
-| de | Colorkin Pro monatlich | Colorkin Pro jährlich | 60 KI-Seiten im Monat, unbegrenzt Bücher |
-| pt-BR | Colorkin Pro mensal | Colorkin Pro anual | 60 páginas de IA por mês e livros ilimitados |
-| ja | Colorkin Pro 月額 | Colorkin Pro 年額 | 毎月AIぬりえ60枚、ブックは作り放題 |
-| th | Colorkin Pro รายเดือน | Colorkin Pro รายปี | หน้า AI 60 หน้าต่อเดือน สร้างสมุดได้ไม่จำกัด |
+| | Pro Monthly | Mô tả Monthly | Pro Yearly | Mô tả Yearly |
+|---|---|---|---|---|
+| en | Colorkin Pro Monthly | 60 AI coloring pages a month and unlimited books | Colorkin Pro Yearly | A full year: 60 AI pages every month, unlimited books |
+| es | Colorkin Pro mensual | 60 páginas con IA al mes y libros ilimitados | Colorkin Pro anual | Ahorra: 60 páginas con IA al mes, libros ilimitados |
+| fr | Colorkin Pro mensuel | 60 pages IA par mois et livres illimités | Colorkin Pro annuel | Meilleur prix : 60 pages IA par mois, livres illimités |
+| de | Colorkin Pro monatlich | 60 KI-Seiten im Monat, unbegrenzt Bücher | Colorkin Pro jährlich | Bester Preis: 60 KI-Seiten im Monat, unbegrenzt Bücher |
+| pt-BR, pt-PT | Colorkin Pro mensal | 60 páginas de IA por mês e livros ilimitados | Colorkin Pro anual | Economize: 60 páginas de IA ao mês, livros ilimitados |
+| ja | Colorkin Pro 月額 | 毎月AIぬりえ60枚、ブックは作り放題 | Colorkin Pro 年額 | いちばんお得：毎月AIぬりえ60枚、ブックは作り放題 |
+| th | Colorkin Pro รายเดือน | หน้า AI 60 หน้าต่อเดือน สร้างสมุดได้ไม่จำกัด | Colorkin Pro รายปี | คุ้มที่สุด: AI 60 หน้าต่อเดือน สร้างสมุดได้ไม่จำกัด |
+
+Mô tả gói Yearly mở đầu bằng "đáng tiền nhất / tiết kiệm" (2026-11-29) để khác gói Monthly: hai gói cho cùng một thứ, chỉ khác giá và dùng thử. Không ghi "free trial" trong mô tả, vì người đã dùng thử không được dùng thử lần nữa.
 
 | | One Coloring Book | Mô tả | Three Coloring Books | Mô tả |
 |---|---|---|---|---|
+| en | One Coloring Book | One book of up to 20 pages, ready to print | Three Coloring Books | Three books of up to 20 pages each |
 | es | Un libro para colorear | Un libro de hasta 20 páginas, listo para imprimir | Tres libros para colorear | Tres libros de hasta 20 páginas cada uno |
 | fr | Un livre de coloriage | Un livre de 20 pages max, prêt à imprimer | Trois livres de coloriage | Trois livres de 20 pages max chacun |
 | de | Ein Malbuch | Ein Buch mit bis zu 20 Seiten, druckfertig | Drei Malbücher | Drei Bücher mit je bis zu 20 Seiten |

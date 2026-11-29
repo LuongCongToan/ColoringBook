@@ -71,7 +71,17 @@ struct PlansPanel: View {
 
     @Environment(\.openURL) private var openURL
     @State private var store = StoreModel.shared
-    @State private var selected = ProductID.yearly
+    @State private var selected = Self.firstSelected
+
+    /// The yearly plan; `-paywallSelect <product id>` (Debug, Simulator)
+    /// starts on another one, for the App Review screenshot of each purchase.
+    private static var firstSelected: String {
+        #if DEBUG && targetEnvironment(simulator)
+        let args = ProcessInfo.processInfo.arguments
+        if let i = args.firstIndex(of: "-paywallSelect"), i + 1 < args.count { return args[i + 1] }
+        #endif
+        return ProductID.yearly
+    }
 
     static let hint = Color(hex: 0x796790)
 

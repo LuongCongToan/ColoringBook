@@ -38,6 +38,7 @@ Vẫn giữ các nguyên tắc của brief: không gói tuần, không xu, khôn
 | iPhone and iPad Apps on Apple Silicon Macs | Bỏ tick cho tới khi chạy thử trên Mac |
 | iPhone and iPad Apps on Apple Vision Pro | Bỏ tick cho tới khi chạy thử |
 | Kids Category | Không (brief mục 2) |
+| Category | Chính **Entertainment**, phụ **Photo & Video** (chốt 2026-11-29; giống Colorify, Colorscape, ColorPic) |
 
 ## Nhóm đăng ký
 
@@ -47,7 +48,7 @@ Vẫn giữ các nguyên tắc của brief: không gói tuần, không xu, khôn
 | Subscription Group Display Name (en-US) | `Colorkin Pro` |
 | App Name Display Options | Use App Name |
 
-Hai gói chung một nhóm, cùng level 1. Người dùng chỉ có một gói tại một thời điểm, và dùng thử chỉ được một lần cho cả nhóm.
+Hai gói chung một nhóm: **Yearly level 1, Monthly level 2** (đổi 2026-11-29). Apple coi level 1 là gói cao hơn, nên tháng → năm là nâng gói, có hiệu lực ngay và hoàn phần tiền tháng chưa dùng; năm → tháng là hạ gói, có hiệu lực khi hết năm. Người dùng chỉ có một gói tại một thời điểm, và dùng thử chỉ được một lần cho cả nhóm.
 
 ## Hai gói đăng ký
 
@@ -63,7 +64,7 @@ Hai gói chung một nhóm, cùng level 1. Người dùng chỉ có một gói t
 | Multiseat | No | No |
 | Nơi bán | Chỉ App Store | Chỉ App Store |
 | Display Name (en-US, tối đa 35 ký tự) | `Colorkin Pro Monthly` | `Colorkin Pro Yearly` |
-| Description (en-US, tối đa 55 ký tự) | `60 AI coloring pages a month and unlimited books` | như gói tháng |
+| Description (en-US, tối đa 55 ký tự) | `60 AI coloring pages a month and unlimited books` | `A full year: 60 AI pages every month, unlimited books` |
 | Review Screenshot | Paywall thấy cả hai gói | cùng ảnh |
 | Tax Category | Match to parent app | như gói tháng |
 
