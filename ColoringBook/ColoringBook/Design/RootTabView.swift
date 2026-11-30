@@ -1,5 +1,6 @@
 import StoreKit
 import SwiftUI
+import UIKit
 
 enum AppTab: Hashable { case home, create, library }
 
@@ -8,7 +9,17 @@ enum AppTab: Hashable { case home, create, library }
 @Observable
 final class AppTabs {
     static let shared = AppTabs()
-    var selected: AppTab = .home
+    var selected: AppTab = .home {
+        // A text field in the tab being left (the book's name in Make a book)
+        // kept the keyboard: hidden with its tab, yet still taking its room,
+        // so New page was squeezed into the top half with Draw my page over
+        // the style cards (user, 2026-11-30). Leaving a tab puts it away.
+        didSet { if selected != oldValue { Self.dismissKeyboard() } }
+    }
+
+    static func dismissKeyboard() {
+        UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+    }
     /// Who is hiding the tab bar: Select mode in My pages and My books (its
     /// own bottom bar, as in Photos), the coloring screen, the book. A set,
     /// not a flag: the screen being left used to show the bar again after

@@ -54,6 +54,13 @@ struct MyPagesView: View {
                                 }
                             }
                             .scaleEffect(tabs.highlightPage == page.id && glow ? 1.04 : 1)
+                            // The pulse belongs to this tile only. Started with
+                            // withAnimation, the repeating animation also took
+                            // the grid moving the other pages down for the new
+                            // one, and the whole screen bobbed up and down
+                            // (user, 2026-11-30).
+                            .animation(glow ? .easeInOut(duration: 0.6).repeatCount(5, autoreverses: true)
+                                            : .easeOut(duration: 0.4), value: glow)
                             .id(page.id)
                     }
                     .buttonStyle(SquishyStyle())
@@ -128,13 +135,11 @@ struct MyPagesView: View {
         .onAppear { store.refresh() }
         .task(id: tabs.highlightPage) {
             guard tabs.highlightPage != nil else { return }
-            withAnimation(.easeInOut(duration: 0.6).repeatCount(5, autoreverses: true)) { glow = true }
+            glow = true
             try? await Task.sleep(for: .seconds(3.5))
             guard !Task.isCancelled else { return }
-            withAnimation(.easeOut(duration: 0.4)) {
-                glow = false
-                tabs.highlightPage = nil
-            }
+            glow = false
+            tabs.highlightPage = nil
         }
     }
 

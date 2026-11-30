@@ -17,6 +17,7 @@ struct BookBuilderView: View {
     /// In-app book: start from fresh, uncolored copies of the pages.
     @State private var freshCopies = false
     @State private var pageSounds = true
+    @FocusState private var titleFocused: Bool
     @State private var coverPreview: UIImage?
     @State private var arranging = false
     @State private var working = false
@@ -49,10 +50,23 @@ struct BookBuilderView: View {
         _pageSounds = State(initialValue: book?.pageSounds ?? true)
     }
 
+    /// Side by side when the app's window is wider than tall. The window,
+    /// not the room the form gets: with the keyboard up that room is wider
+    /// than tall on a phone held upright, the form switched layout, the
+    /// title field was rebuilt and the keyboard went away at once; coming
+    /// back to the screen while it slid down opened it side by side (user,
+    /// 2026-11-30). The keyboard never changes the window.
+    private static func isWide(_ room: CGSize) -> Bool {
+        let window = UIApplication.shared.connectedScenes
+            .compactMap { ($0 as? UIWindowScene)?.keyWindow?.bounds.size }.first
+        let size = window ?? room
+        return size.width > size.height
+    }
+
     var body: some View {
         GeometryReader { geo in
             ScrollView {
-                if geo.size.width > geo.size.height {
+                if Self.isWide(geo.size) {
                     // On its side: the cover and options on the left, the
                     // pages on the right (the pages were below the fold on a
                     // phone, polish-plan 79).
@@ -80,7 +94,7 @@ struct BookBuilderView: View {
             }
         }
         .background(Kid.background.ignoresSafeArea())
-        .safeAreaInset(edge: .bottom) { mainButton }
+        .safeAreaInset(edge: .bottom) { if !titleFocused { mainButton } }
         // After the pinned button, so the button sits above the tab bar.
         .kidTabBarClearance()
         .navigationTitle(editing == nil ? "Make a book" : "Edit book")
@@ -92,7 +106,16 @@ struct BookBuilderView: View {
                     .font(Kid.titleBold(28))
                     .foregroundStyle(Kid.ink)
             }
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button { titleFocused = false } label: {
+                    Text("Done").font(Kid.bodyBold(17)).foregroundStyle(Kid.ink)
+                }
+            }
         }
+        .scrollDismissesKeyboard(.immediately)
+        // Leaving with the keyboard up: put it away first.
+        .onDisappear { titleFocused = false }
         .onAppear {
             store.refresh()
             #if DEBUG && targetEnvironment(simulator)
@@ -171,6 +194,9 @@ struct BookBuilderView: View {
                     TextField("Child's name", text: $options.childName,
                               prompt: Text("Child's name").foregroundStyle(Kid.ink.opacity(0.45)))
                         .textInputAutocapitalization(.words)
+                        .focused($titleFocused)
+                        .submitLabel(.done)
+                        .onSubmit { titleFocused = false }
                         .font(Kid.bodyBold(20))
                         .foregroundStyle(Kid.ink)
                     if options.childName.isEmpty && !savedName.isEmpty {
@@ -200,6 +226,10 @@ struct BookBuilderView: View {
                 }
                 .padding(.horizontal, 12)
                 .frame(height: 46)
+                // Anywhere in the box opens the keyboard, not only the line
+                // of text (it took two or three tries, user 2026-11-30).
+                .contentShape(Rectangle())
+                .onTapGesture { titleFocused = true }
                 .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Self.fieldFill))
                 .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(Self.lilacLine, lineWidth: 2))
             }
