@@ -98,6 +98,11 @@ struct ColoringView: View {
         .background(Theme.background.ignoresSafeArea())
         .environment(\.colorScheme, .light)
         .toolbar(.hidden, for: .navigationBar)
+        // Room for the keyboard only with the Text tool, whose words box
+        // is in the tools: iOS kept that room after a keyboard elsewhere had
+        // gone (Make a book's name), and the page shrank to nothing between
+        // the tools and an empty band (user, 2026-11-30, iPhone 17).
+        .ignoresSafeArea(.keyboard, edges: session.tool == .text ? [] : .bottom)
         .sheet(item: $exported) { page in
             ShareSheet(items: [page.image])
         }

@@ -116,6 +116,9 @@ struct BookBuilderView: View {
         .scrollDismissesKeyboard(.immediately)
         // Leaving with the keyboard up: put it away first.
         .onDisappear { titleFocused = false }
+        // The name field is at the top: no room is made for the keyboard,
+        // so a room left behind by it can never squeeze the form.
+        .ignoresSafeArea(.keyboard)
         .onAppear {
             store.refresh()
             #if DEBUG && targetEnvironment(simulator)

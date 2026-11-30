@@ -112,16 +112,23 @@ struct RootTabView: View {
 
     private var tabView: some View {
         TabView(selection: $tabs.selected) {
+            // The tab screens never make room for the keyboard: iOS kept
+            // that room after leaving a screen with the keyboard up (Make a
+            // book's name), and the next screen came up squeezed into the
+            // top half (user, 2026-11-30, measured on an iPhone 17). The
+            // screens that type do their own (Make a book's name sits at the
+            // top; coloring's words box, ColoringView).
             Tab(value: AppTab.home) {
                 PageLibraryView().id(tabs.homeReset).kidTabBarSpace()
+                    .ignoresSafeArea(.keyboard)
             }
             Tab(value: AppTab.create) {
-                NavigationStack { CreatePageView() }.kidTabBarSpace()
+                NavigationStack { CreatePageView().ignoresSafeArea(.keyboard) }.kidTabBarSpace()
             }
             Tab(value: AppTab.library) {
                 // A new identity drops whatever was pushed (Save from a
                 // page opened in a book lands on Pages, not in the book).
-                NavigationStack { LibraryView() }.id(tabs.libraryReset).kidTabBarSpace()
+                NavigationStack { LibraryView().ignoresSafeArea(.keyboard) }.id(tabs.libraryReset).kidTabBarSpace()
             }
         }
     }
