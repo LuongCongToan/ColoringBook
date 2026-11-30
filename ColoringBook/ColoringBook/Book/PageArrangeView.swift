@@ -18,6 +18,8 @@ struct PageArrangeView: View {
     /// share of it: the selection hugs this (polish-plan 86).
     @State private var pictureContent = CGRect(x: 0, y: 0, width: 1, height: 1)
     @State private var photo: UIImage?
+    /// The background's decorations, decoded at screen size once.
+    @State private var overlay: UIImage?
     @State private var placement = PagePlacement()
 
     @GestureState private var pictureDrag = CGSize.zero
@@ -163,8 +165,8 @@ struct PageArrangeView: View {
                 // The photo's place depends on the picture's: wait for it,
                 // or the photo jumps when the picture arrives.
                 if showsPhoto, let photo, picture != nil { photoLayer(photo, k: k) }
-                if let background {
-                    Image(decorative: background.overlay, scale: 1)
+                if let overlay {
+                    Image(uiImage: overlay)
                         .resizable()
                         .allowsHitTesting(false)
                 }
@@ -231,7 +233,11 @@ struct PageArrangeView: View {
         let live = livePhoto(image.size, k: k)
         let s = live.scale * k
         return ZStack(alignment: .topLeading) {
-            Color.white
+            // The shadow on the paper's shape only: a shadow on the whole
+            // print made SwiftUI blur the photo again on every frame of a
+            // drag (it lagged, user 2026-11-30).
+            Rectangle().fill(.white)
+                .shadow(color: .black.opacity(0.3), radius: 5, x: 1, y: 2)
             Image(uiImage: image)
                 .resizable()
                 .frame(width: base.photo.width * s, height: base.photo.height * s)
@@ -239,7 +245,6 @@ struct PageArrangeView: View {
         }
         .frame(width: base.print.width * s, height: base.print.height * s)
         .overlay(Rectangle().strokeBorder(Color(white: 0.85), lineWidth: 0.5))
-        .shadow(color: .black.opacity(0.3), radius: 5, x: 1, y: 2)
         .rotationEffect(live.angle)
         .position(x: live.center.x * k, y: live.center.y * k)
         .onTapGesture { selected = .photo }
@@ -345,19 +350,36 @@ struct PageArrangeView: View {
         if args.contains("-selectPhoto") { selected = .photo }
         if args.contains("-selectPicture") { selected = .picture }
         #endif
-        if let url = pages.pages.first(where: { $0.id == pageID })?.photo {
-            photo = UIImage(contentsOfFile: url.path)
+        // Pictures decoded once at about screen size: full-size ones (a
+        // 12-megapixel photo, the page at print size) were scaled down again
+        // on every frame of a drag (polish, 2026-11-30). Only their shape
+        // counts for the layout, so a smaller copy places the same.
+        if let url = pages.pages.first(where: { $0.id == pageID })?.photo,
+           let full = UIImage(contentsOfFile: url.path) {
+            photo = await Self.screenCopy(full, longSide: 1600)
+        }
+        if let background {
+            overlay = await Self.screenCopy(UIImage(cgImage: background.overlay), longSide: 2048)
         }
         if let (art, saved) = try? await pages.load(pageID) {
-            let image = ColoringSession(art: art, pageID: pageID, restoring: saved).renderImage()
-            picture = image
-            pictureContent = Self.drawnPart(of: image)
+            let full = ColoringSession(art: art, pageID: pageID, restoring: saved).renderImage()
+            pictureContent = Self.drawnPart(of: full)
+            picture = await Self.screenCopy(full, longSide: 2048)
         }
         // Handles on from the start (user, 2026-11-30): on the photo print
         // when the page shows one, else on the picture.
         if selected == nil {
             if showsPhoto, photo != nil, picture != nil { selected = .photo } else if picture != nil { selected = .picture }
         }
+    }
+
+    /// A decoded copy no longer than `longSide` pixels on its long side,
+    /// same shape; the image itself when it is already that small.
+    private static func screenCopy(_ image: UIImage, longSide: CGFloat) async -> UIImage {
+        let pixels = CGSize(width: image.size.width * image.scale, height: image.size.height * image.scale)
+        let k = min(1, longSide / max(pixels.width, pixels.height))
+        let size = CGSize(width: (pixels.width * k).rounded(), height: (pixels.height * k).rounded())
+        return await image.byPreparingThumbnail(ofSize: size) ?? image
     }
 
     /// The box around everything that is not white paper, from a small copy
