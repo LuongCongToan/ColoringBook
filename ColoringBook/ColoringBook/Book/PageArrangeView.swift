@@ -353,6 +353,11 @@ struct PageArrangeView: View {
             picture = image
             pictureContent = Self.drawnPart(of: image)
         }
+        // Handles on from the start (user, 2026-11-30): on the photo print
+        // when the page shows one, else on the picture.
+        if selected == nil {
+            if showsPhoto, photo != nil, picture != nil { selected = .photo } else if picture != nil { selected = .picture }
+        }
     }
 
     /// The box around everything that is not white paper, from a small copy
