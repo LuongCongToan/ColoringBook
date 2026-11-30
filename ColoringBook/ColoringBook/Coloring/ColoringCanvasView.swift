@@ -438,6 +438,7 @@ final class ColoringCanvasUIView: UIView, UIScrollViewDelegate, UIGestureRecogni
         case .began:
             begin(recognizer)
             recognizer.setTranslation(.zero, in: page)
+            liftAboveFinger(recognizer)
         case .changed:
             guard let sticker = current() else { return }
             let t = recognizer.translation(in: page)
@@ -446,6 +447,26 @@ final class ColoringCanvasUIView: UIView, UIScrollViewDelegate, UIGestureRecogni
             layoutStickers()
         default:
             end()
+        }
+    }
+
+    /// The finger hid the sticker it was moving (user, 2026-11-30): when a
+    /// drag starts, the sticker slides up until its bottom edge sits a
+    /// little above the finger, and moves from there. It stays where it was
+    /// seen when the finger lifts. A big sticker rises at most about 110 pt.
+    private func liftAboveFinger(_ recognizer: UIPanGestureRecognizer) {
+        guard let sticker = current() else { return }
+        let zoom = max(scrollView.zoomScale, 0.01)
+        let finger = recognizer.location(in: page)
+        let centerPt = CGPoint(x: sticker.center.x * fitScale, y: sticker.center.y * fitScale)
+        let half = stickerViews[sticker.id].map { max($0.bounds.width, $0.bounds.height) / 2 }
+            ?? sticker.size * fitScale / 2
+        // Page points; on screen the gap is 28 pt and the cap 110 pt.
+        let lift = min(max(0, centerPt.y + half - (finger.y - 28 / zoom)), 110 / zoom)
+        guard lift > 1 else { return }
+        session.updateSticker(sticker.id, center: CGPoint(x: sticker.center.x, y: (centerPt.y - lift) / fitScale))
+        UIView.animate(withDuration: 0.15, delay: 0, options: [.curveEaseOut, .beginFromCurrentState]) {
+            self.layoutStickers()
         }
     }
 
