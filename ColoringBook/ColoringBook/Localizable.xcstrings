@@ -16480,6 +16480,53 @@
         }
       }
     },
+    "Use two fingers to move the page" : {
+      "comment" : "Coloring screen: a short hint after zooming in with the brush, rainbow or eraser, which draw with one finger.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit zwei Fingern verschiebst du die Seite"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa dos dedos para mover la página"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilise deux doigts pour déplacer la page"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2本の指でページを動かせます"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use dois dedos para mover a página"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use dois dedos para mover a página"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ใช้สองนิ้วเพื่อเลื่อนหน้า"
+          }
+        }
+      }
+    },
     "Video" : {
       "localizations" : {
         "de" : {

@@ -199,19 +199,57 @@ struct PageTile: View {
     var tint: Color = Kid.yellow
 
     var body: some View {
-        AsyncImage(url: url) { image in
-            image.resizable().scaledToFit()
-        } placeholder: {
-            Color.white
-        }
-        // A new thumbnail is written on every save; key on the time.
-        .id(updated)
+        ThumbnailImage(url: url, updated: updated)
         .frame(maxWidth: .infinity, minHeight: 140, maxHeight: 140)
         .padding(10)
         .background(RoundedRectangle(cornerRadius: Kid.radius, style: .continuous).fill(.white))
         .overlay(RoundedRectangle(cornerRadius: Kid.radius, style: .continuous).strokeBorder(tint, lineWidth: 4))
         .shadow(color: tint.opacity(0.35), radius: 6, y: 4)
     }
+}
+
+/// A saved page's thumbnail from disk, decoded off the main thread and kept
+/// in memory, so Home and My pages show it at once when they come back
+/// (AsyncImage read the file again every time, slow on phones with many
+/// pages, user 2026-11-30). A new thumbnail is written on every save, so
+/// the save time is part of the key.
+struct ThumbnailImage: View {
+    let url: URL
+    let updated: Date
+    var placeholder: Color = .white
+
+    @State private var image: UIImage?
+
+    private var key: NSString { "\(url.path)#\(updated.timeIntervalSince1970)" as NSString }
+
+    var body: some View {
+        Group {
+            if let image = image ?? Thumbnails.cache.object(forKey: key) {
+                Image(uiImage: image).resizable().scaledToFit()
+            } else {
+                placeholder
+            }
+        }
+        .task(id: key) {
+            if let cached = Thumbnails.cache.object(forKey: key) { image = cached; return }
+            let url = url
+            let loaded = await Task.detached(priority: .userInitiated) {
+                UIImage(contentsOfFile: url.path)?.preparingForDisplay()
+            }.value
+            if let loaded { Thumbnails.cache.setObject(loaded, forKey: key) }
+            image = loaded
+        }
+    }
+}
+
+enum Thumbnails {
+    /// About 50 KB per thumbnail on disk, roughly 1 MB decoded; the system
+    /// empties it under memory pressure.
+    static let cache: NSCache<NSString, UIImage> = {
+        let cache = NSCache<NSString, UIImage>()
+        cache.countLimit = 120
+        return cache
+    }()
 }
 
 // MARK: - Round buttons in the bar

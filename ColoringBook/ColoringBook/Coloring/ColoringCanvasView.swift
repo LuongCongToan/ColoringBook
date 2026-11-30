@@ -10,7 +10,10 @@ import UIKit
 /// read in the page view never need the zoom factored in.
 ///
 /// One finger colors, draws or moves a sticker. Two fingers zoom and pan, with
-/// every tool, so a child cannot push the page away by accident.
+/// every tool. Zoomed in, one finger also pans with the tools that only tap
+/// (fill, sticker, text, frame): it did nothing there, and people expected
+/// it to move the page (user, 2026-11-30). Brush, rainbow and eraser keep
+/// one finger for drawing.
 final class ColoringCanvasUIView: UIView, UIScrollViewDelegate, UIGestureRecognizerDelegate {
     let session: ColoringSession
 
@@ -142,7 +145,34 @@ final class ColoringCanvasUIView: UIView, UIScrollViewDelegate, UIGestureRecogni
 
     func viewForZooming(in scrollView: UIScrollView) -> UIView? { page }
 
-    func scrollViewDidZoom(_ scrollView: UIScrollView) { centerPage() }
+    /// Set once the page has been moved (not zoomed) while a drawing tool
+    /// was chosen: the "two fingers" hint has done its job (ColoringView).
+    static let panLearnedKey = "panHintLearned"
+    private var zoomAtDragStart: CGFloat = 1
+
+    func scrollViewWillBeginDragging(_ scrollView: UIScrollView) {
+        zoomAtDragStart = scrollView.zoomScale
+    }
+
+    func scrollViewDidEndDragging(_ scrollView: UIScrollView, willDecelerate decelerate: Bool) {
+        let moved = abs(scrollView.zoomScale - zoomAtDragStart) < 0.01
+        if moved, scrollView.zoomScale > 1.001, session.tool.usesSize {
+            UserDefaults.standard.set(true, forKey: Self.panLearnedKey)
+        }
+    }
+
+    func scrollViewDidZoom(_ scrollView: UIScrollView) {
+        centerPage()
+        updatePanFingers()
+    }
+
+    /// One finger pans a zoomed-in page unless the tool draws with it.
+    private func updatePanFingers() {
+        let fingers = scrollView.zoomScale > 1.001 && !session.tool.usesSize ? 1 : 2
+        if scrollView.panGestureRecognizer.minimumNumberOfTouches != fingers {
+            scrollView.panGestureRecognizer.minimumNumberOfTouches = fingers
+        }
+    }
 
     func scrollViewDidEndZooming(_ scrollView: UIScrollView, with view: UIView?, atScale scale: CGFloat) {
         zoomTarget = nil
@@ -176,6 +206,7 @@ final class ColoringCanvasUIView: UIView, UIScrollViewDelegate, UIGestureRecogni
 
     func refresh() {
         applyRequestedZoom()
+        updatePanFingers()
         // A new frame means new lines.
         if shownLines !== session.art.lines {
             shownLines = session.art.lines
@@ -334,7 +365,7 @@ final class ColoringCanvasUIView: UIView, UIScrollViewDelegate, UIGestureRecogni
     /// starts on a sticker belongs to the sticker.
     private func stickerOwns(_ recognizer: UIGestureRecognizer) -> Bool {
         guard session.tool.movesStickers else { return false }
-        if recognizer is UIPanGestureRecognizer, recognizer.numberOfTouches < 2 { return false }
+        // One finger on a sticker moves the sticker, not the page.
         return session.sticker(at: pagePoint(recognizer)) != nil || activeSticker != nil
     }
 

@@ -13,6 +13,12 @@ struct ColoringView: View {
     @State private var exported: ExportedPage?
 
     @State private var autosave: Task<Void, Never>?
+    /// "Use two fingers to move the page", for a moment after zooming in
+    /// with a tool that draws with one finger (user, 2026-11-30).
+    @State private var panHint = false
+    /// True once the page was moved with a drawing tool chosen; until then
+    /// the hint comes back on each zoom in (ColoringCanvasUIView).
+    @AppStorage(ColoringCanvasUIView.panLearnedKey) private var panLearned = false
 
     init(art: LineArt, pageID: UUID = UUID(), saved: SavedPage? = nil, photo: Data? = nil) {
         _session = State(initialValue: ColoringSession(art: art, pageID: pageID, restoring: saved, photo: photo))
@@ -178,6 +184,41 @@ struct ColoringView: View {
                 }
             }
             .animation(.easeInOut(duration: 0.15), value: session.showsReframing)
+            .overlay(alignment: .top) {
+                if panHint {
+                    Label("Use two fingers to move the page", systemImage: "hand.draw.fill")
+                        .font(Kid.bodyBold(15))
+                        .foregroundStyle(Kid.ink)
+                        .lineLimit(2)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal, 16)
+                        .padding(.vertical, 10)
+                        .background(Capsule().fill(.white).shadow(color: Kid.ink.opacity(0.18), radius: 8, y: 3))
+                        .padding(.top, 12)
+                        .padding(.horizontal, 24)
+                        .transition(.move(edge: .top).combined(with: .opacity))
+                        .allowsHitTesting(false)
+                }
+            }
+            .animation(.easeInOut(duration: 0.25), value: panHint)
+            .onChange(of: session.zoom) { old, new in
+                if old <= 1.001, new > 1.001 { showPanHint() }
+            }
+            .onChange(of: session.tool) { _, _ in
+                if session.zoom > 1.001 { showPanHint() }
+            }
+    }
+
+    /// One finger pans a zoomed page with the tools that tap; with brush,
+    /// rainbow and eraser it draws, so say how to move the page. Shown until
+    /// the page has been moved once with one of those tools.
+    private func showPanHint() {
+        guard session.tool.usesSize, !panLearned, !panHint else { return }
+        panHint = true
+        Task {
+            try? await Task.sleep(for: .seconds(2.5))
+            panHint = false
+        }
     }
 
     @Environment(\.dismiss) private var dismiss

@@ -251,9 +251,13 @@ enum ShelfCovers {
         let key = key(book, first: first)
         if let image = memory[key] { return image }
         let file = folder.appendingPathComponent(key + ".jpg")
-        if let image = UIImage(contentsOfFile: file.path) {
-            memory[key] = image
-            return image
+        // Read and decoded off the main thread: Home keeps scrolling.
+        let saved = await Task.detached(priority: .userInitiated) {
+            UIImage(contentsOfFile: file.path)?.preparingForDisplay()
+        }.value
+        if let saved {
+            memory[key] = saved
+            return saved
         }
         var source: BookPageSource?
         if let first, let (art, saved) = try? await PageStore.shared.load(first.id) {

@@ -275,7 +275,9 @@ struct PageLibraryView: View {
                 NavigationLink { BookListView() } label: { seeAll }
             }
             ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 16) {
+                // Lazy: only the covers on screen are drawn. With every book
+                // drawn at once, Home took seconds to settle on a full shelf.
+                LazyHStack(spacing: 16) {
                     ForEach(Array(bookStore.books.enumerated()), id: \.element.id) { index, book in
                         NavigationLink {
                             BookReaderView(bookID: book.id)

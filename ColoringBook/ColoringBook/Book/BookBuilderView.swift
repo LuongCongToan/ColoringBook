@@ -594,12 +594,7 @@ private struct PageThumb: View {
     let updated: Date
 
     var body: some View {
-        AsyncImage(url: url) { image in
-            image.resizable().scaledToFit()
-        } placeholder: {
-            Color(.secondarySystemBackground)
-        }
-        .id(updated)
+        ThumbnailImage(url: url, updated: updated, placeholder: Color(.secondarySystemBackground))
     }
 }
 
